@@ -48,7 +48,7 @@ O parceiro valida se as dimensões e métricas do seu projeto estão mapeadas pa
 
 ## Comece com um plano passo a passo do AA para o CJA
 
->[!VIDEO](https://video.tv.adobe.com/v/3508619/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508681/?captions=por_br&learn=on&enablevpops)
 
 >[!IMPORTANT]
 >
