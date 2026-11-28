@@ -45,7 +45,7 @@ Saiba como o Guia de implementação do ACA no CX Enterprise Coworker cria um pl
 - Como os planos diferem entre uma implantação existente do CJA e uma implementação independente do Content Analytics.
 - Como rastrear o progresso, revisar hipóteses e exportar tarefas de implementação para CSV e Jira.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508620/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508672/?captions=por_br&learn=on&enablevpops)
 
 ## Adicionar o Content Analytics a uma implantação existente do CJA
 
