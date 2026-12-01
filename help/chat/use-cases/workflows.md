@@ -4,9 +4,9 @@ title: Fluxos de Trabalho de Chat de Colaborador
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 0089deb08fffb7ff7318d3b8ad0d89d465999793
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '9483'
+source-wordcount: '9536'
 ht-degree: 6%
 ---
 # Fluxos de trabalho de chat do colaborador {#use-cases}
@@ -176,7 +176,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 | [Criar um resumo de conteúdo](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Transforme uma direção de campanha aprovada em requisitos para a oferta, o tom, as mensagens principais, o canal, o local, as variantes e o conteúdo necessário. | `content-brief` | Adobe Journey Optimizer (AJO) | &quot;Transforme este resumo em requisitos de escrita para um email de winback quente para assinantes dos EUA expirados: 20% de desconto até o domingo, com o CTR como KPI.&quot; |
 | [Gerar imagens](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Criar ou transformar visuais de campanha para inserções aprovadas, incluindo imagens principais, recortes, sobreposições, variantes e ativos assinados. | `generate-image` | Adobe Journey Optimizer (AJO) | &quot;Gere uma imagem principal premium para este email de venda de primavera usando a direção da marca aprovada.&quot; |
 | [Salvar conteúdo do canal](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Salve o conteúdo da campanha aprovada como um ativo de rascunho ou preencha-o em um modelo de origem no AJO ou em outra solução de ação compatível. | `save-channel-content` | Adobe Journey Optimizer (AJO) | &quot;Preencha o conteúdo aprovado no modelo de origem e prepare-o para revisão.&quot; |
-| [Revisar e regenerar conteúdo](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Aplique alterações confirmadas ao conteúdo da campanha existente, incluindo texto, tom, tradução, linhas de assunto, planos de ação e resultados de revisão. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;Deixe o tom mais quente, preservando a oferta aprovada e o CTA.&quot; |
+| [Revisar e regenerar conteúdo](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer/using/content-management/content-management-coworker-skills#ce-channel-content){target="_blank"} | Aplique alterações confirmadas ao conteúdo da campanha, incluindo texto, tom, tradução, linhas de assunto, chamadas para ação e apontamentos para revisão. | `revise-regenerate-content` | Adobe Journey Optimizer (AJO) | &quot;Deixe o tom mais quente, preservando a oferta aprovada e o CTA.&quot; |
 
 **Informações relacionadas**
 
@@ -308,6 +308,8 @@ Use o Bate-papo com colegas de trabalho para localizar e atualizar entregas, ger
 **Informações relacionadas**
 
 * [Introdução ao Adobe Campaign](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/get-started){target="_blank"} fornece uma visão geral do Adobe Campaign v8.
+* [Trabalhar com IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
+* [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explica como abrir o Colaborador no Campaign Web e lista os prompts sugeridos.
 
 ## Otimização
 

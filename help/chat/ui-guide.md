@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1fd895142c5f222c3a5f47e30390d2cf9072fad1
+source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
 workflow-type: tm+mt
-source-wordcount: '2131'
+source-wordcount: '2141'
 ht-degree: 3%
 ---
 # Introdução ao Chat do Colaborador {#ui-guide}
@@ -25,6 +25,7 @@ A tabela a seguir mostra onde cada experiência está disponível.
 | Real-Time CDP | Disponível agora | Em breve |
 | Adobe Journey Optimizer | Disponível agora | Em breve |
 | Adobe Journey Optimizer B2B Edition | Disponível agora | Em breve |
+| Adobe Campaign v8 | Disponível agora | Disponível agora |
 | Customer Journey Analytics | Disponível agora | Disponível agora |
 | Customer Journey Analytics B2B edition | Disponível agora | Disponível agora |
 | Content Analytics | Disponível agora | Disponível agora |
@@ -226,7 +227,7 @@ Use o botão de exibição para alternar entre os layouts de grade e lista.
 
 ### Conectar um servidor {#server}
 
-A integração do servidor a conecta o Coworker Chat a ferramentas e serviços externos, como o Adobe Journey Optimizer, Real-Time CDP, Target e Workfront.
+A integração do servidor a conecta o Coworker Chat a ferramentas e serviços externos, como o Adobe Journey Optimizer, Adobe Campaign v8, Real-Time CDP, Target e Workfront.
 
 1. Navegue até **[!UICONTROL Personalizações]** > **[!UICONTROL Usuário]** > **[!UICONTROL Integrações]**
 
