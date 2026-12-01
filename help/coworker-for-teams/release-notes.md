@@ -4,9 +4,9 @@ title: Notas de versão do CX Enterprise Coworker para equipes
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: bb309a69ffd855e0b7ac4d6a722a2ddf8850c9d8
+source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
 workflow-type: tm+mt
-source-wordcount: '4892'
+source-wordcount: '6232'
 ht-degree: 0%
 ---
 # Notas de versão do Adobe CX Enterprise Coworker para equipes {#release-notes}
@@ -14,6 +14,167 @@ ht-degree: 0%
 Os lançamentos de colegas de trabalho para equipes operam em um modelo de entrega contínua que permite uma abordagem mais escalável e em fases para a implantação de recursos.
 
 ## Novembro de 2026 {#nov-2026}
+
+**Data de lançamento: 25 de novembro de 2026**
+
+* Siga o progresso passo a passo do assistente diretamente em sua conversa
+* Revise o histórico de progresso completo enquanto o assistente ainda está trabalhando
+* Abrir visualizações de conversa diretamente no quadro de campanha
+* As conversas preservam sua posição de leitura quando as visualizações são redimensionadas
+* As atualizações de progresso correspondem ao tamanho do texto da conversa
+* Fazer upload de documentos de marca maiores sem incorporá-los nas mensagens
+* Veja o progresso do upload e cancele os arquivos antes que eles terminem o upload
+* Escolher arquivos de substituição quando um upload não puder ser concluído
+* Continuar os uploads de arquivo solicitados sem perder o lugar da conversa
+* Baixar arquivos carregados anteriormente diretamente do histórico da conversa
+* Visualizar documentos e planilhas carregados do seu quadro de campanha
+* Remover arquivos de um quadro sem excluir os originais armazenados
+* Adicione imagens ao kit de marcas e as visualize em tamanho normal
+* As imagens de marcas salvas recentemente permanecem visíveis durante a atualização de detalhes
+* Exclua os logotipos de marca indesejados após confirmar sua escolha
+* Quando disponíveis, as descrições de imagens sociais agora são salvas com o rascunho
+* Mover seções de email entre layouts com comentários de posição suspensa mais claros
+* Arrastamentos de email cancelados restauram controles de edição sem mover conteúdo
+* Sugestões de prompt específicas do evento são exibidas antes das ideias de tendência
+* Respostas de múltipla escolha são mais fáceis de ler em ambos os temas
+* Os títulos e as descrições das ideias da campanha seguem o idioma selecionado
+* A configuração do remetente sugere detalhes de Responder para, preservando suas alterações
+* Obter ajuda acessível pelo teclado ao lado dos campos de configuração do remetente
+* Os erros de configuração do remetente explicam se salvar ou ativar precisa de atenção
+* As etapas de configuração do remetente se encaixam mais confortavelmente em telas menores
+
+**Data de lançamento: 19 de novembro de 2026**
+
+* Visualize modelos de campanha confortavelmente e crie campanhas pelo seu telefone
+* Aperte para ampliar emails em dispositivos móveis enquanto mantém o redimensionamento de toque
+* Os nomes de arquivo anexados permanecem legíveis sem ultrapassar telas estreitas
+* As conversas seguem novas respostas sem interromper a leitura de mensagens anteriores
+* O progresso da campanha permanece visível enquanto o conteúdo social termina a geração
+* As visualizações do público-alvo social mostram o progresso do carregamento até que os detalhes cheguem
+* A análise do Launch mostra as edições mais recentes da publicação social salva
+* Rótulos de fluxos de trabalho sociais vinculados corretamente ao lado de seus ícones de canal
+* As configurações e os workflows da campanha usam ícones consistentes e reconhecíveis
+* A limpeza do público-alvo de amostra evita tentativas repetidas e preserva alterações não relacionadas
+* Os downloads da campanha usam o nome da identidade da sua marca
+* Os cartões de marca priorizam os logotipos e são recuperados quando as imagens não podem ser carregadas
+* A edição de imagens é interrompida com segurança quando seu editor original é fechado
+* Quando disponível, edite descrições de imagem de email ou marque imagens como decorativas
+* Quando disponível, tente descrições de imagens sociais sem salvar ou publicar
+* A configuração comercial preenche sugestões de sites mesmo quando os detalhes da conta chegam posteriormente
+* A orientação do perfil de negócios determina se um kit de marca está disponível
+* As contas pessoais não veem mais opções indisponíveis de alternância de organização
+* Ajuda abre a documentação atual de Colaborador para equipes
+* As sugestões de campanha desatualizadas do Adobe MAX foram removidas
+
+**Data de lançamento: 11 de novembro de 2026**
+
+* Altere o kit de marca de uma campanha diretamente nas Configurações do Campaign
+* Confirme as alterações de marca antes de aplicá-las ao conteúdo recém-gerado
+* Revisar detalhes do público-alvo social sem sair da conversa
+* As versões anteriores do Social Post permanecem compactas até que você as expanda
+* As visualizações da campanha exibem de forma consistente o nome da identidade da sua marca
+* A alternância de organizações mantém você na mesma versão do aplicativo
+
+**Data de lançamento: 10 de novembro de 2026**
+
+* Ajustar assuntos de email sugeridos, pré-cabeçalhos e corpo de texto antes de aplicar
+* Alternar entre sugestões sem perder as alterações de rascunho
+* Sugestões em branco não podem substituir seu conteúdo de email existente
+* Os assuntos e pré-cabeçalhos sugeridos permanecem em uma única linha
+* As sugestões de corpo do email preservam quebras de linha e texto literal
+* Os controles de edição de email permanecem alinhados quando as visualizações são redimensionadas ou reabertas
+* Os menus de ação de email abrem sem alternar ou quebrar inesperadamente
+* Novos quadros de campanha apresentam ativos existentes antes de destacar as atualizações recebidas
+* As conversas via celular continuam seguindo novas respostas até você sair
+* Voltar para a mensagem mais recente do histórico de conversas anteriores
+* As mensagens são repetidas uma vez quando o tempo limite de uma entrega impede o processamento
+* Abrir modelos de email diretamente das linhas da tabela, ou por nome em dispositivos móveis
+* As tabelas de modelo se ajustam à tela enquanto mantêm as ações ao seu alcance
+* Os erros de carregamento de modelo explicam o problema e oferecem a tentativa
+* Os modelos excluídos mostram um aviso claro em vez de visualizações vazias
+* As visualizações de rascunho do Social mostram os nomes de marca salvos e os logotipos não cortados
+* As opções de idioma do Campaign reconhecem as configurações salvas e o idioma do aplicativo
+* A configuração comercial sugere seu site a partir de seu email comercial
+* Visualizações de imagens preparadas localmente podem ser exibidas em seu navegador
+
+**Data de lançamento: 9 de novembro de 2026**
+
+* Editar postagens sociais ao lado da conversa com uma ação Fechar clara
+* Edite rascunhos de conteúdo social vinculados à campanha antes do lançamento da campanha
+* Procurar variantes de publicação sem alterar a seleção de publicação
+* Conclua o salvamento de edições sociais antes de alternar os bate-papos ou fechar as visualizações
+* Os salvamentos com falha mantêm as edições disponíveis para nova tentativa
+* Feche o editor social com a opção Escape nas telas menores
+* Rascunhos sociais únicos se encaixam mais confortavelmente em conversas
+* As orientações do Launch seguem o idioma selecionado de forma mais consistente
+* Os controles de campanha via celular permanecem fora do caminho durante a revisão do lançamento
+* Retornar dos quadros de campanha para a página e a guia originais
+* Os resumos de campanha mostram públicos-alvo sem um rótulo de amostra redundante
+
+**Data de lançamento: 8 de novembro de 2026**
+
+* Editar rascunhos de conteúdo social desvinculados diretamente de conversas e ativos de campanha
+* A edição em redes sociais é aberta ao lado de conversas com uma ação Fechar clara
+* Legendas sociais e hashtags são salvas ao sair do campo
+* Procurar variantes sociais sem alterar a selecionada para publicação
+* As edições sociais pendentes terminam de ser salvas antes de você sair do editor
+* Edite rascunhos de conteúdo social vinculados ao fluxo de trabalho antes que sua campanha seja iniciada
+* As visualizações de campanha retêm as variantes sociais selecionadas para publicação
+* As visualizações de imagens sociais se encaixam mais confortavelmente no espaço disponível
+* Rascunhos de conteúdo social individuais usam uma visualização menor em conversas
+* Cancelar o carregamento do Adobe Express sem perder o local
+* As variantes sociais de plataforma única não mostram mais guias de canal desnecessárias
+* Consulte detalhes do seguidor social agrupados por conta e plataforma
+* Atualizações posteriores do público-alvo social permanecem juntas em sua conversa
+* As visualizações de carregamento social aparecem somente enquanto o conteúdo está sendo gerado
+* As visualizações do carregamento social permanecem em uma linha em telas menores
+* Conectar contas de redes sociais ausentes diretamente da sua conversa
+* Conectar contas elegíveis do Instagram por meio do logon do Facebook
+* Permissões do Instagram ausentes explicam o que permitir ao reconectar
+* Retornar à conversa correta após conectar as contas de redes sociais
+* Revisar conteúdo social, contas e agendamentos antes do lançamento
+* Escolha o lançamento imediato ou agende campanhas sociais para depois
+* O cancelamento de alterações no agendamento preserva as configurações salvas anteriormente
+* As contas sociais conectadas o levam diretamente para iniciar a análise
+* A análise do lançamento é aberta sem piscar brevemente a tela de configuração da conexão
+* Os avisos de inicialização mostram motivos claros sem repetir a mesma mensagem
+* Inicializações de campanha bem-sucedidas abrem Insights automaticamente
+* Abrir o painel de campanha diretamente nas conversas via celular
+* A disponibilidade do lançamento usa seu local de conexão atual
+* Escolher datas, horas e fusos horários diretamente nas conversas
+* As solicitações de agendamento explicam quando uma data futura é necessária
+* Quando disponível, pare uma resposta e veja seu status de interrompido
+* As conversas reabertas retêm avisos para respostas que foram interrompidas
+* Bate-papos recentes permanecem firmes ao alternar entre conversas
+* Ao abrir uma conversa, você será direcionado à mensagem mais recente
+* Os destaques do painel de campanha apresentam novas campanhas sem repetir o trabalho antigo
+* O quadro destaca a pausa enquanto o bate-papo móvel cobre o quadro
+* A navegação móvel mostra a seção que você realmente selecionou
+* Sair de um quadro de campanha o leva de volta ao ponto em que você começou
+* O cabeçalho de ideias da campanha se encaixa mais confortavelmente em telefones
+* Anexe arquivos de até 12 MB a conversas de campanha
+* As visualizações de email e os designs salvos retêm os planos de fundo originais
+* Os controles de formatação de email permanecem alinhados ao rolar e redimensionar
+* Continuar trabalhando enquanto as importações de contatos de supressão estão sendo processadas
+* As importações de contatos superdimensionadas perguntam antes de fazer upload das primeiras 3.000 linhas
+* Atualizar contatos suprimidos sem reenviar uma importação incerta
+* A configuração do domínio lembra quando você confirma a adição de registros DNS
+* Baixar registros DNS como um arquivo de texto amigável para registradores
+* A configuração do remetente impede a duplicação de endereços de email entre domínios
+* Alternar organizações do seu perfil no modo independente
+* Nomeie novos espaços de trabalho e renomeie-os quando os planos forem alterados
+* A criação do Workspace mostra o progresso e o notifica quando está pronto
+* Localizar membros da organização qualificados ao adicionar colegas de equipe aos espaços de trabalho
+* O gerenciamento de equipe exibe nomes de membros em vez de identificadores de conta
+* Os formulários do Workspace são enviados com a tecla Enter e mostram resultados em branco mais claros
+* Escolher apenas idiomas compatíveis com o aplicativo
+* As datas e horas dos insights seguem o idioma selecionado
+* Os gráficos de insights têm rótulos, dicas de ferramentas e status de campanha mais claros
+* Os indicadores de uso aparecem de forma consistente no bate-papo, nas configurações e na revisão de lançamentos
+* Os erros explicam o que aconteceu e oferecem ações de recuperação mais claras
+* Recuperar uma sessão expirada sem perder a página original
+* A administração de avaliações mostra quando os usuários aceitaram o consentimento
+* Os estados vazios de habilidades usam o texto Colaborador atual para equipes
 
 **Data de lançamento: 3 de novembro de 2026**
 
