@@ -308,8 +308,8 @@ Use o Bate-papo com colegas de trabalho para localizar e atualizar entregas, ger
 **Informações relacionadas**
 
 * [Introdução ao Adobe Campaign](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/get-started){target="_blank"} fornece uma visão geral do Adobe Campaign v8.
-* [Trabalhar com IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
-* [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explica como abrir o Colaborador no Campaign Web e lista os prompts sugeridos.
+* [Trabalhar com IA](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
+* [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/pt-br/docs/campaign-web/v8/start/ai-features){target="_blank"} explica como abrir o Colaborador no Campaign Web e lista os prompts sugeridos.
 
 ## Otimização
 
