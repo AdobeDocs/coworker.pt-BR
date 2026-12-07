@@ -4,9 +4,9 @@ description: Pergunte ao bate-papo com colegas de trabalho sobre seu conteúdo e
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -30,13 +30,13 @@ Para fazer perguntas sobre o seu conteúdo, é necessário:
 
 * O Chat do Colaborador conectou-se às visualizações de dados do Customer Journey Analytics. Consulte [Introdução à análise de dados com o Chat de Colaborador](/help/chat/use-cases/data-insights/analytics-chat.md).
 * Acesso de visualização às visualizações de dados que você deseja analisar. O Chat do colega herda suas permissões do Customer Journey Analytics.
-* Uma visualização de dados configurada para o Content Analytics. Consulte [Configurar Content Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/content-analytics/configuration/configuration) no guia do Customer Journey Analytics.
+* Uma visualização de dados configurada para o Content Analytics. Consulte [Configurar Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/configuration/configuration) no guia do Customer Journey Analytics.
 
 ## Fazer uma pergunta sobre conteúdo
 
 1. Faça logon no Colaborador.
 
-1. Selecione **[!UICONTROL Novo chat]**.
+1. Select **[!UICONTROL Novo chat]**.
 
 1. No campo de texto, faça uma pergunta sobre o conteúdo. Por exemplo:
 
@@ -93,11 +93,11 @@ A habilidade entende como os dados do Content Analytics são estruturados. Por e
 * **Experience IDs:** quando você pergunta sobre uma página específica, os filtros de habilidades por ID de experiência de conteúdo que identifica essa página.
 * **Atributos gerados por IA:** cada ativo e experiência é descrito por atributos como estilo de fotografia, cores, tom e estratégia de persuasão. A habilidade usa esses atributos para explicar por que o conteúdo tem bom desempenho, não apenas qual conteúdo tem bom desempenho.
 
-Para obter a lista completa dos componentes, consulte [componentes do Content Analytics](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/content-analytics/report/components) no guia do Customer Journey Analytics.
+Para obter a lista completa dos componentes, consulte [componentes do Content Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/content-analytics/report/components) no guia do Customer Journey Analytics.
 
 ### Atribuição
 
-A habilidade escolhe o modelo de atribuição que se adapta à sua pergunta. Por exemplo, uma pergunta sobre cliques em uma imagem é respondida de forma diferente de uma pergunta sobre a receita para a qual essa imagem contribuiu. Para obter mais informações, consulte [Modelos de atribuição](https://experienceleague.adobe.com/pt-br/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) no manual do Customer Journey Analytics.
+A habilidade escolhe o modelo de atribuição que se adapta à sua pergunta. Por exemplo, uma pergunta sobre cliques em uma imagem é respondida de forma diferente de uma pergunta sobre a receita para a qual essa imagem contribuiu. Para obter mais informações, consulte [Modelos de atribuição](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/attribution/models#attribution-models) no manual do Customer Journey Analytics.
 
 ### Análises e fluxos de trabalho comuns
 
@@ -121,7 +121,7 @@ A habilidade seleciona visualizações que se ajustam à sua pergunta e aos dado
 * Nomeie a métrica e o intervalo de datas que deseja analisar, como receita do último trimestre.
 * Especifique os segmentos, públicos ou canais que deseja comparar.
 * Pergunte sobre atributos de conteúdo, como imagens, temas ou mensagens, em vez de arquivos individuais, quando quiser saber por que o conteúdo tem bom desempenho.
-* Adicione sua visualização de dados preferida à memória do Chat do colaborador se você sempre analisar a mesma. Consulte [Adicionar uma visualização de dados ou preferência de conjunto de relatórios na Memória](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Peça explicitamente ao Bate-papo do Colaborador para lembrar sua visualização de dados padrão. Consulte [Salvar padrões de relatórios](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximas etapas
 
