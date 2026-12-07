@@ -5,9 +5,9 @@ role: User, Developer
 level: Beginner, Intermediate
 last-substantial-update: 2026-09-22
 jira: KT-22451
-source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
+source-git-commit: 4569461e6d184b263b5a08f7b0837c59cd7962d5
 workflow-type: tm+mt
-source-wordcount: '677'
+source-wordcount: '586'
 ht-degree: 0%
 ---
 
@@ -40,18 +40,6 @@ Declarar a preferência que você deseja que o Colaborador mantenha, em vez de a
 1. Revise o cartão de confirmação ou a notificação no chat quando o Coworker salvar, atualizar ou remover uma memória.
 
 O parceiro avalia se uma preferência solicitada é válida antes de salvá-la.
-
-## Conteúdo de memória não suportado {#unsupported-memory-content}
-
-Uma solicitação explícita não expande o que a Memória suporta. O conteúdo a seguir está fora do escopo de memória desta versão:
-
-| Conteúdo | Exemplo |
-| --- | --- |
-| Regras ou lógica de negócios | Uma definição de negócios de churn como 90 dias de inatividade. |
-| Mapeamentos de glossário ou terminologia | Um mapeamento de pedidos online para uma métrica de análise específica. |
-| Workflows ou procedimentos reutilizáveis | Um procedimento permanente para preparar e publicar um relatório de campanha. |
-
-Mantenha os padrões de trabalho separados do significado comercial. Uma visualização de dados padrão identifica onde você geralmente trabalha. Ela não define uma métrica, cálculo ou mapeamento de terminologia.
 
 ## Preferências salvas em conversas {#saved-preferences-in-conversations}
 
