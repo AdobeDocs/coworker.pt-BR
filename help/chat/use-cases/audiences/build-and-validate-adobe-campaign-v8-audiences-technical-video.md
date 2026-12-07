@@ -23,4 +23,4 @@ ht-degree: 0%
 
 Saiba como usar o CX Enterprise Coworker para transformar um resumo da campanha em um público-alvo de carrinho abandonado no Adobe Campaign v8 por meio de uma conversa natural. Neste vídeo, refine as regras de direcionamento, valide os resultados com exemplos de perfil e detalhamentos de condição, aprove a criação de públicos-alvo e revise o fluxo de trabalho gerado no Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509274/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3509278/?captions=por_br&learn=on)
