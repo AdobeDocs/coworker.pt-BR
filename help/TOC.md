@@ -6,15 +6,16 @@ description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o c
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
+source-git-commit: e167603842a094cd560d6f3956c17f4fab9000d7
 workflow-type: tm+mt
-source-wordcount: '418'
+source-wordcount: '420'
 ht-degree: 19%
 ---
 
 # CX Enterprise Coworker {#content}
 
 - [Guia do colega de trabalho](home.md)
+- [Disponibilidade global](/help/global-readiness.md)
 - [Adobe CX Enterprise Coworker para plataformas de IA](/help/ai-platforms.md)
 - Administração {#administration}
   - [Controle de acesso para colaborador](./administration/access-control.md)
