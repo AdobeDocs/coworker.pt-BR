@@ -4,9 +4,9 @@ description: Pergunte ao bate-papo com colegas de trabalho sobre seu conteúdo e
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 3cfee4503efc246c105156e3b99260912eb74d49
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '1042'
+source-wordcount: '1029'
 ht-degree: 2%
 ---
 
@@ -36,7 +36,7 @@ Para fazer perguntas sobre o seu conteúdo, é necessário:
 
 1. Faça logon no Colaborador.
 
-1. Selecione **[!UICONTROL Novo chat]**.
+1. Select **[!UICONTROL Novo chat]**.
 
 1. No campo de texto, faça uma pergunta sobre o conteúdo. Por exemplo:
 
@@ -121,7 +121,7 @@ A habilidade seleciona visualizações que se ajustam à sua pergunta e aos dado
 * Nomeie a métrica e o intervalo de datas que deseja analisar, como receita do último trimestre.
 * Especifique os segmentos, públicos ou canais que deseja comparar.
 * Pergunte sobre atributos de conteúdo, como imagens, temas ou mensagens, em vez de arquivos individuais, quando quiser saber por que o conteúdo tem bom desempenho.
-* Adicione sua visualização de dados preferida à memória do Chat do colaborador se você sempre analisar a mesma. Consulte [Adicionar uma visualização de dados ou preferência de conjunto de relatórios na Memória](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
+* Peça explicitamente ao Bate-papo do Colaborador para lembrar sua visualização de dados padrão. Consulte [Salvar padrões de relatórios](/help/chat/use-cases/data-insights/analytics-chat.md#add-a-data-view-or-report-suite-preference-in-memory).
 
 ## Próximas etapas
 

@@ -3,13 +3,12 @@ audience: user
 user-guide-title: CX Enterprise Coworker
 user-guide-description: Saiba mais sobre o Adobe CX Enterprise Coworker, um companheiro de equipe alimentado por IA que automatiza a experiência do cliente e os fluxos de trabalho de marketing em toda a organização.
 description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o conhecimento do seu produto e obtenha insights operacionais usando IA no CX Enterprise.
-solution: Coworker
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
-dummy: true
-source-git-commit: 012a9027de4dc557fcf66bd8454aef1859007150
+autotag-review: '2026-12-07T23:10:33.149Z'
+source-git-commit: 3df5fbd423e34510c5f14ef0a2a15150c3e47586
 workflow-type: tm+mt
-source-wordcount: '411'
+source-wordcount: '418'
 ht-degree: 19%
 ---
 
@@ -62,6 +61,7 @@ ht-degree: 19%
       - [Avalie a integridade da plataforma e crie públicos-alvo](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [Da ideia para o público-alvo pronto para ativação](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
       - [Por que meu público-alvo teve um pico/queda?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
+      - [Criar e validar públicos-alvo do Adobe Campaign v8](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Jornadas {#journeys}
       - [Criar uma jornada usando linguagem natural](./chat/use-cases/journeys/create-journey-from-natural-language.md)
       - [Criar uma jornada a partir de uma imagem](./chat/use-cases/journeys/create-journey-from-image.md)

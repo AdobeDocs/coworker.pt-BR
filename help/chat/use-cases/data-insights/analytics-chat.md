@@ -4,9 +4,9 @@ description: Configure o Adobe CX Enterprise Coworker Chat para analisar dados d
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1ab2ef6014d3e64e264b46e5a0c43653fe36bbea
+source-git-commit: ecab23a3f926ad159a9f02e65e37b3cdcf8dcb23
 workflow-type: tm+mt
-source-wordcount: '2220'
+source-wordcount: '2208'
 ht-degree: 4%
 ---
 # Introdução à análise de dados com o Chat de colaborador
@@ -42,7 +42,7 @@ O Bate-papo com colegas de trabalho se conecta ao Customer Journey Analytics e a
 
 1. Em Colaborador, selecione [!UICONTROL **Personalizações**] no painel esquerdo.
 
-1. Selecione a guia [!UICONTROL **Integrações**] e verifique se [!UICONTROL **cja-mcp**] e [!UICONTROL **aa-mcp**] estão disponíveis na sua lista de servidores conectados.
+1. Select a guia [!UICONTROL **Integrações**] e verifique se [!UICONTROL **cja-mcp**] e [!UICONTROL **aa-mcp**] estão disponíveis na sua lista de servidores conectados.
 
    Use o campo de pesquisa para filtrar rapidamente a lista de integrações disponíveis.
 
@@ -60,7 +60,7 @@ Você pode ter acesso a várias visualizações de dados no Customer Journey Ana
 
 ### Decida quais visualizações de dados ou conjuntos de relatórios você deseja usar
 
-Informe ao Colaborador os tipos de perguntas que você deseja responder e pergunte a ele quais visualizações de dados ou conjuntos de relatórios você tem acesso que fornecem essas informações. Você também pode [definir sua visualização de dados ou conjunto de relatórios como uma preferência na memória](#add-a-data-view-or-report-suite-preference-in-memory).
+Informe ao Colaborador os tipos de perguntas que você deseja responder e pergunte a ele quais visualizações de dados ou conjuntos de relatórios você tem acesso que fornecem essas informações. Você também pode [salvar padrões de relatórios na Memória](#add-a-data-view-or-report-suite-preference-in-memory).
 
 **Você:**
 
@@ -94,15 +94,15 @@ OK, usarei a visualização de dados `Customer lifecycle` para responder a pergu
 
 >[!ENDSHADEBOX]
 
-### Adicionar uma visualização de dados ou preferência de conjunto de relatórios na memória
+### Salvar padrões de relatórios {#add-a-data-view-or-report-suite-preference-in-memory}
 
-O Chat do Colaborador contém um recurso de memória que permite fornecer a ele acesso a informações que se estendem por todos os chats. É uma boa prática adicionar suas visualizações de dados ou conjuntos de relatórios preferidos como preferências na memória do Colaborador.
+Peça explicitamente ao Bate-papo do Colaborador para lembrar sua visualização de dados padrão ou conjunto de relatórios. Por exemplo, peça para lembrar que sua visualização de dados padrão é `Customer lifecycle`.
 
-1. No Bate-papo com colega, na navegação à esquerda, selecione o ícone Memória.
+Também é possível solicitar preferências para conjuntos de dados, dimensões e filtros. O colaborador avalia se cada preferência solicitada é válida.
 
-1. Na página Memória, na seção [!UICONTROL **Preferências armazenadas**], especifique uma ou mais visualizações de dados ou conjuntos de relatórios que você deseja que o Chat do Colaborador use em seus chats.
+Revise o cartão de confirmação ou a notificação no chat quando o Colaborador salvar a preferência. O colaborador aplica o padrão salvo quando relevante em conversas posteriores.
 
-   ![Seção Memória no painel esquerdo](../../assets/coworker-memory.png)
+Uma preferência salva não concede acesso aos dados nem define métricas. Para obter preferências e exclusões compatíveis, consulte [Memória no Colaborador](/help/customizations/memory/what-is-memory.md).
 
 ## Exemplo: descobrir onde os clientes chegam
 

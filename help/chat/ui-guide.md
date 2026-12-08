@@ -5,9 +5,9 @@ jira: KT-22106
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: cd30567d7e8d1df1c6df772f00da564e350df83c
+source-git-commit: 9efe06fee621cfb7c86ba6c05a12ba40803671b7
 workflow-type: tm+mt
-source-wordcount: '2141'
+source-wordcount: '2123'
 ht-degree: 3%
 ---
 # Introdução ao Chat do Colaborador {#ui-guide}
@@ -107,7 +107,7 @@ Para fazer uma pergunta ao Colaborador:
 1. [Abrir Colaborador](#sign-in).
 1. Execute um dos procedimentos a seguir:
 
-   * Selecione um prompt em **[!UICONTROL Sugerido para você]**. O Bate-papo com colegas de trabalho o adiciona à caixa de entrada, onde você pode editá-lo.
+   * Select um prompt em **[!UICONTROL Sugerido para você]**. O Bate-papo com colegas de trabalho o adiciona à caixa de entrada, onde você pode editá-lo.
    * Insira sua própria solicitação na caixa **[!UICONTROL Pergunte qualquer coisa ao parceiro]**.
 
 1. (Opcional) Adicione contexto, escolha como o Chat de colaborador responde ou dita sua mensagem. Consulte [Adicionar contexto e escolha um estilo de resposta](#input-options).
@@ -264,10 +264,12 @@ Um plug-in agrupa habilidades e servidores para que você possa instalá-los e g
 
 ### Gerenciar memória
 
-A memória permite que o Bate-papo com colegas de trabalho lembre de suas preferências nas conversas, para que as respostas permaneçam relevantes ao longo do tempo. Use a guia **[!UICONTROL Memória]** para controlar o que ela mantém.
+Peça explicitamente ao Bate-papo do Colaborador para lembrar as preferências profissionais suportadas e os padrões de trabalho. O colega aplica as preferências salvas automaticamente quando relevante em conversas posteriores.
 
-1. Clique em **[!UICONTROL Memória]** na página Personalizações.
-1. Ativar **[!UICONTROL Habilitar memória]**. Desative para impedir que o Bate-papo de Colaborador lembre-se entre sessões.
-1. Em **[!UICONTROL Preferências armazenadas]**, verifique o que o Chat do Colaborador salvou. É possível editar, excluir ou inspecionar cada entrada e filtrar entradas por categoria.
-1. Use o **[!UICONTROL Histórico de memórias salvas]** para ver uma linha do tempo de alterações em suas memórias.
+Vá para **[!UICONTROL Personalizações]** > **[!UICONTROL Memória]** para exibir as memórias salvas, excluí-las ou desabilitar Memória no nível do usuário.
 
+Para editar uma preferência, peça ao Chat do Colaborador para atualizá-la no chat.
+
+Para obter exemplos com suporte e limites de escopo, consulte [Memória no Colaborador](/help/customizations/memory/what-is-memory.md).
+
+<!-- Draft review: Source conversation inspection, category filters, and saved history controls remain unconfirmed. -->
