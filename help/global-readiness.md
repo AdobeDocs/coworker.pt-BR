@@ -4,9 +4,9 @@ description: Saiba mais sobre suporte a idiomas e disponibilidade global no Adob
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: 02b1c69b72e5f7523c95e25fdb9571ddd332931a
 workflow-type: tm+mt
-source-wordcount: '1314'
+source-wordcount: '1313'
 ht-degree: 2%
 ---
 
@@ -115,29 +115,27 @@ Você pode solicitar vários idiomas de destino em uma conversa. O colaborador v
 
 A habilidade Localização de conteúdo oferece suporte aos 21 idiomas a seguir.
 
-| Idioma |
-| --- |
-| Árabe |
-| Português do Brasil |
-| Búlgaro |
-| Croata |
-| Tcheco |
-| Dinamarquês |
-| Inglês |
-| Francês |
-| Alemão |
-| Hindi |
-| Húngaro |
-| Italiano |
-| Japonês |
-| Coreano |
-| Macedônio |
-| Chinês simplificado |
-| espanhol |
-| Sueco |
-| Chinês tradicional |
-| Turco |
-| Ucraniano |
+- Árabe
+- Português do Brasil
+- Búlgaro
+- Croata
+- Tcheco
+- Dinamarquês
+- Inglês
+- Francês
+- Alemão
+- Hindi
+- Húngaro
+- Italiano
+- Japonês
+- Coreano
+- Macedônio
+- Chinês simplificado
+- espanhol
+- Sueco
+- Chinês tradicional
+- Turco
+- Ucraniano
 
 Essa lista se aplica à Localização de conteúdo, não à interface do produto ou às conversas de bate-papo com colegas de trabalho. O colaborador verifica se os pares de idiomas solicitados são compatíveis antes da tradução.
 
