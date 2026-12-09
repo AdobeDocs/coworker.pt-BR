@@ -11,7 +11,7 @@ product_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f0c0539e2910250953f9a09ed0c42490a8f2677a
+source-git-commit: 768beb1306ea894b352230c2e3cd7f243ff7b199
 workflow-type: tm+mt
 source-wordcount: '1462'
 ht-degree: 0%
@@ -58,8 +58,8 @@ Os limites estão desativados por padrão. Até que você defina um limite, nada
 ## Abrir gerenciamento de crédito {#open-credit-management}
 
 1. Abra a experiência do Colaborador. Para obter instruções, consulte [Entrar no Colaborador](/help/chat/ui-guide.md#sign-in).
-1. Abra o menu de perfil e selecione **[!UICONTROL Configurações de administração]**.
-1. **[!UICONTROL Créditos]** do Select.
+1. Abra o menu de perfil e clique em **[!UICONTROL Configurações de administração]**.
+1. Clique em **[!UICONTROL Créditos]**.
 
    A página **[!UICONTROL Créditos]** é aberta com duas guias: **[!UICONTROL Visão geral]** e **[!UICONTROL Uso de crédito]**.
 
@@ -118,7 +118,7 @@ Use a exibição de uso para monitorar o consumo da sua organização e de cada 
 
    <!-- TODO: Add screenshot of the usage view with data. A production-like environment is needed. -->
 
-Para ir para as configurações de limite, selecione **[!UICONTROL Gerenciar limites]** na guia **[!UICONTROL Visão geral]**.
+Para ir para as configurações de limite, clique em **[!UICONTROL Gerenciar limites]** na guia **[!UICONTROL Visão geral]**.
 
 <!-- FLAG: Confirm where Manage limits leads. -->
 
@@ -156,7 +156,7 @@ Defina um limite de crédito mensal para controlar quantos créditos cada usuár
    <!-- FLAG: The demo noted this interface is still being revised. Confirm the button and option labels. PRD describes a default rule for all users with an option "Overwrite existing custom limits" (custom limits are kept unless selected), and a 1x to 10x multiplier. Confirm whether these appear in the December UI. -->
 
 1. Revise o resumo da sua seleção.
-1. Selecione **[!UICONTROL Aplicar]**.
+1. Clique em **[!UICONTROL Aplicar]**.
 
    A lista de usuários agora mostra o limite mensal para cada usuário selecionado. Os novos usuários obtêm o limite padrão a partir da primeira utilização, se você definir um.
 
