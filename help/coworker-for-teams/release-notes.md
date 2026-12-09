@@ -4,14 +4,40 @@ title: Notas de versão do CX Enterprise Coworker para equipes
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 1028cc6d220786bb2b912cf903924a4afa851e5b
+source-git-commit: fa8baee2d0623a6370072b2c5a319dba21037832
 workflow-type: tm+mt
-source-wordcount: '6232'
+source-wordcount: '6429'
 ht-degree: 0%
 ---
 # Notas de versão do Adobe CX Enterprise Coworker para equipes {#release-notes}
 
 Os lançamentos de colegas de trabalho para equipes operam em um modelo de entrega contínua que permite uma abordagem mais escalável e em fases para a implantação de recursos.
+
+## Dezembro de 2026 {#dec-2026}
+
+**Data de lançamento: 4 de dezembro de 2026**
+
+* Consulte status de subdomínio mais claros e orientações para concluir a configuração.
+* Revise registros DNS e adicione remetentes de subdomínios verificados.
+* Classificar tabelas de subdomínio e remetente por seus cabeçalhos de coluna.
+* Os limites de subdomínio e as configurações de duplicação explicam problemas em seu idioma.
+* Redimensionar colunas de administração de avaliação para ler rótulos e datas mais longos.
+* Os rótulos de edição e administração de email usam letras maiúsculas e minúsculas mais consistentes.
+* Envie instruções personalizadas por email diretamente com a tecla Enter.
+* As sugestões de email ficam ao alcance ao editar o redimensionamento dos painéis.
+* As seções de email continuam a rolar suavemente durante movimentos lentos de arrastar.
+* As opções de resposta selecionadas têm descrições mais claras e fáceis de ler.
+* O progresso da integração e os anúncios seguem o idioma selecionado.
+* Estilos adicionais de escrita de marca mostram etiquetas em seu idioma.
+* Os campos de logotipo obrigatórios explicam as informações ausentes em seu idioma.
+* A validação de email de supressão segue o idioma do aplicativo selecionado.
+* O foco do teclado retorna após adicionar o primeiro contato suprimido.
+* Os cabeçalhos do modelo italiano usam o texto corrigido para criadores.
+* Substituir os logotipos preserva as diretrizes de uso para a geração futura de conteúdo.
+* Os erros de substituição de logotipo explicam o problema, preservando suas edições.
+* Sites de marca inacessíveis mostram orientações úteis para tentar novamente.
+* Os erros de salvamento de habilidades permanecem visíveis sem perder o rascunho.
+* Enviar arquivos anexados no chat sem adicionar uma mensagem.
 
 ## Novembro de 2026 {#nov-2026}
 
