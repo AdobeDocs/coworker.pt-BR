@@ -4,14 +4,22 @@ description: Saiba mais sobre versões e atualizações de recursos do Adobe CX 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 9795a61218158b212f4bee2cc8f6fdd44f12bcc7
+source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '281'
 ht-degree: 7%
 ---
 # Notas de versão {#release-notes}
 
 Saiba mais sobre os novos recursos e atualizações do Adobe CX Enterprise Coworker. Revise cada versão por data.
+
+## 10 de dezembro de 2026 {#december-10-2026}
+
+Gerencie créditos de colaborador e controle o uso em sua organização.
+
+| Recurso | Descrição |
+| --- | --- |
+| Gerenciar créditos | Os administradores podem visualizar os créditos contratados, disponíveis e consumidos, monitorar o uso para a organização e usuários individuais e definir limites de crédito mensais. Saiba mais sobre [gerenciamento de créditos](/help/administration/manage-credits.md). |
 
 ## 7 de dezembro de 2026 {#december-7-2026}
 
