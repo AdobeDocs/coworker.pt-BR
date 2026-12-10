@@ -150,7 +150,7 @@ Use o Adobe Express para editar suas imagens no Co-worker para equipes. Você po
 
 ![](./assets/create-an-email-campaign-9.png)
 
-**Usuários com uma licença**: você tem acesso total ao editor da Web do Adobe Express, o que permite ajustar as configurações do ativo, gerar conteúdo com o Firefly, adicionar texto e aplicar personalizações adicionais. Para obter detalhes completos, consulte a [documentação do Adobe Express](https://helpx.adobe.com/express/web.html).
+**Usuários com uma licença**: você tem acesso total ao editor da Web do Adobe Express, o que permite ajustar as configurações do ativo, gerar conteúdo com o Firefly, adicionar texto e aplicar personalizações adicionais. Para obter detalhes completos, consulte a [documentação do Adobe Express](https://helpx.adobe.com/br/express/web.html).
 
 **Usuários sem licença**: você pode usar qualquer uma das seguintes ferramentas:
 
