@@ -4,9 +4,9 @@ title: Criar uma campanha de email
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c016088569c32dce8357ce56f6783cd7ef84b145
+source-git-commit: d9f9e773182e0c733be6a3e546ba8d3de140e0b7
 workflow-type: tm+mt
-source-wordcount: '933'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Criar uma campanha de email {#create-an-email-campaign}
@@ -110,13 +110,44 @@ Há duas maneiras de atualizar seu conteúdo.
   * &quot;Encurte a cópia do corpo.&quot;
   * &quot;Torne a call to action mais forte.&quot;
 
-Você também pode usar os botões AI para ajudar a refinar o Assunto ou o Pré-cabeçalho.
+Clique em **Configurações do remetente** para usar os botões de IA para ajudar a refinar o assunto ou o pré-cabeçalho do seu email.
 
-![](./assets/create-an-email-campaign-4.png)
+![](./assets/create-an-email-campaign-4.png){width="600" zoomable="yes"}
 
 >[!TIP]
 >
->Pressione a tecla escape sempre que estiver em um editor de Colaborador de campanhas ou em uma caixa de diálogo (campanhas, jornada etc.) para sair rapidamente.
+>Pressione a tecla Escape sempre que estiver em um colega de trabalho para o editor de equipes ou diálogo (campanhas, jornada, etc.) para sair rapidamente.
+
+### Ações no editor
+
+**Exibição de desktop e dispositivo móvel**
+
+Select o ícone móvel ou da área de trabalho para ver como seu email será renderizado em cada formato e fazer alterações conforme necessário.
+
+**Histórico de versões**
+
+Clique no ícone Version history para revisar todas as versões anteriores do email e reverter para uma, se desejado.
+
+**Gerar imagens e texto**
+
+Select uma imagem ou corpo de texto e clique no ícone de IA para gerar ou gerar novamente o conteúdo.
+
+Imagens: insira um aviso para que uma imagem seja criada ou editada para você.
+
+Texto: reduza ou aumente o texto, atualize o tom ou substitua-o completamente. Você também pode inserir instruções personalizadas.
+
+**Editar imagens no Adobe Express**
+
+Use o Adobe Express para editar suas imagens no Co-worker para equipes. Você pode usá-lo com ou sem uma licença.
+
+Usuários com uma licença: você tem acesso total ao editor da Web do Adobe Express, permitindo ajustar configurações de ativos, gerar conteúdo com o Firefly, adicionar texto e aplicar personalizações adicionais. Para obter detalhes completos, consulte a [documentação do Adobe Express](https://helpx.adobe.com/express/web.html).
+
+Usuários sem licença: você pode usar qualquer uma das seguintes ferramentas:
+
+* Redimensionar imagem
+* Remover plano de fundo
+* Cortar imagem
+* Converter em JPEG ou PNG
 
 ## Etapa 5: enviar um email de teste
 
@@ -161,3 +192,7 @@ Verifique se o arquivo CSV não contém caracteres ocultos &quot;avançados&quot
 **Como faço para compartilhar uma campanha de rascunho com um colega de equipe para revisão?**
 
 Não há nenhum botão &quot;compartilhar&quot; neste momento. No entanto, você pode baixar o conteúdo como HTML ou exportá-lo como um documento do PDF ou do Word.
+
+**O Adobe preserva as credenciais nas imagens?**
+
+Sim, a exportação ou o download preserva suas credenciais de conteúdo, e qualquer email que chegue à caixa de entrada do usuário final (enviando um email de teste ou iniciando uma campanha) preserva as credenciais de conteúdo. [Saiba mais](/help/coworker-for-teams/c2pa-metadata.md)
