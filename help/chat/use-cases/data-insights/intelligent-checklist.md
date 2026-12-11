@@ -1,9 +1,29 @@
 ---
 title: Gerar uma lista de verificação de implementação em projetos de colaboração
 description: Saiba como o Co-worker Projects gera uma lista de verificação de implementação pré-preenchida a partir do seu plano de Guias de implementação, com etapas que você pode atribuir e rastrear.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+feature: AI Tools
+role: Admin, User
+level: Intermediate
+doc-type: Feature Video
+last-substantial-update: 2026-12-11T00:00:00.000Z
+jira: KT-23120
+TQID: 'https://experienceleague.adobe.com/BTDrc2qgK6s2ucJytSkMKL4VDkmeJLT6lvmhxy6I5dY'
+product_v2:
+  - id: fdae8433-07cd-42e7-acce-738afe63f6bb
+    internal-label: Coworker
+feature_v2:
+  - id: 53154dd1-20f1-5a97-b9a7-235dbb8518a8
+    internal-label: Projects
+topic_v2:
+  - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
+  - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
+    internal-label: Customer experience
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+    internal-label: Customer journeys
+source-git-commit: c06ed84c70b3461f418036c735250a75deee3a50
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +52,9 @@ Use esta lista de verificação para:
 
 * Apresente portas de aprovação para etapas que precisam ser aprovadas antes que sua equipe avance.
 
+## Planejar uma implementação do Customer Journey Analytics: plano passo a passo
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Antes de começar
 
@@ -59,9 +82,9 @@ Antes de usar esse recurso, lembre-se do seguinte:
 
 1. Faça logon no Colaborador.
 
-1. Selecione [!UICONTROL **Projetos**] no painel de navegação.
+1. Select [!UICONTROL **Projetos**] no painel de navegação.
 
-1. Selecione [!UICONTROL **Novo projeto**] e selecione o manual predefinido que corresponde ao plano do guia de implementação.
+1. [!UICONTROL **Novo projeto**] do Select e selecione o manual predefinido que corresponda ao plano do guia de implementação.
 
    O colaborador transforma seu plano em um projeto pré-preenchido com as etapas ordenadas para seu caminho.
 
