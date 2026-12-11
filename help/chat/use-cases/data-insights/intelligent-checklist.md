@@ -1,9 +1,9 @@
 ---
 title: Gerar uma lista de verificação de implementação em projetos de colaboração
 description: Saiba como o Co-worker Projects gera uma lista de verificação de implementação pré-preenchida a partir do seu plano de Guias de implementação, com etapas que você pode atribuir e rastrear.
-source-git-commit: 4d91397c769a76fba4f0ec1c3e86938a01fe2c6a
+source-git-commit: 2305219531844103b81c393e44b9492de7956441
 workflow-type: tm+mt
-source-wordcount: '703'
+source-wordcount: '713'
 ht-degree: 0%
 ---
 
@@ -32,6 +32,9 @@ Use esta lista de verificação para:
 
 * Apresente portas de aprovação para etapas que precisam ser aprovadas antes que sua equipe avance.
 
+## Planejar uma implementação do Customer Journey Analytics: plano passo a passo
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
 
 ## Antes de começar
 
@@ -59,9 +62,9 @@ Antes de usar esse recurso, lembre-se do seguinte:
 
 1. Faça logon no Colaborador.
 
-1. Selecione [!UICONTROL **Projetos**] no painel de navegação.
+1. Select [!UICONTROL **Projetos**] no painel de navegação.
 
-1. Selecione [!UICONTROL **Novo projeto**] e selecione o manual predefinido que corresponde ao plano do guia de implementação.
+1. [!UICONTROL **Novo projeto**] do Select e selecione o manual predefinido que corresponda ao plano do guia de implementação.
 
    O colaborador transforma seu plano em um projeto pré-preenchido com as etapas ordenadas para seu caminho.
 

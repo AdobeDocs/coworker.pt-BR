@@ -1,9 +1,9 @@
 ---
 title: Valide a implementação de streaming de mídia com o Co-worker
 description: Saiba como a habilidade de validação de mídia de transmissão do Coworker verifica a configuração, as sessões e os logs para confirmar se a implementação está sendo rastreada corretamente.
-source-git-commit: b54085a497ca4bbf0003d5837d816206a4d40396
+source-git-commit: 2305219531844103b81c393e44b9492de7956441
 workflow-type: tm+mt
-source-wordcount: '1304'
+source-wordcount: '1312'
 ht-degree: 0%
 ---
 
@@ -33,6 +33,10 @@ Use esta habilidade para:
   Este recurso está atualmente com a Disponibilidade Limitada.
 
 * Obtenha uma verificação geral de integridade com um único prompt, nenhuma ID de sessão ou registro necessário, que acumula sua configuração e uma amostra de sessões recentes.
+
+## Planejar, implementar e validar uma implementação de mídia de transmissão
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
 
 ## Antes de começar
 
@@ -65,7 +69,7 @@ Antes de usar essa habilidade, lembre-se do seguinte:
 
 1. Faça logon no Colaborador.
 
-1. Selecione **[!UICONTROL Novo chat]**.
+1. Select **[!UICONTROL Novo chat]**.
 
 1. No campo de texto, descreva o que deseja validar. Por exemplo:
 
