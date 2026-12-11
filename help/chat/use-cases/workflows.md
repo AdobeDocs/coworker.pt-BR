@@ -4,9 +4,9 @@ title: Fluxos de Trabalho de Chat de Colaborador
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: c0ab042cd5651c4af41d24c2ea4c27d9ab644049
+source-git-commit: ebffe28a03046081c1f76a5471861835ef2f50b2
 workflow-type: tm+mt
-source-wordcount: '9476'
+source-wordcount: '9619'
 ht-degree: 6%
 ---
 # Fluxos de trabalho de chat do colaborador {#use-cases}
@@ -36,9 +36,9 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: Experiência da marca - Produção de experiência - Sites](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
+* [Recursos de agente no AEM: Experiência da marca - Produção de experiência - Sites](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-sites)
 
-* [Recursos de agente no AEM: Experiência da marca - Produção de experiência - Forms](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
+* [Recursos de agente no AEM: Experiência da marca - Produção de experiência - Forms](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/experience-production/use-cases#use-cases-forms)
 
 ### Desenvolvimento
 
@@ -53,7 +53,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: experiência da marca - desenvolvimento](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
+* [Recursos de agente no AEM: experiência da marca - desenvolvimento](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/development/use-cases)
 
 ### Integração
 
@@ -66,7 +66,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: experiência da marca - integração](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
+* [Recursos de agente no AEM: experiência da marca - integração](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-experience/onboarding/use-cases)
 
 ## Supervisor de conteúdo
 
@@ -81,7 +81,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: Supervisor de conteúdo - Detecção de conteúdo](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
+* [Recursos de agente no AEM: Supervisor de conteúdo - Detecção de conteúdo](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/discovery/use-cases)
 
 ### Otimização de conteúdo
 
@@ -93,7 +93,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: Supervisor de conteúdo - Otimização de conteúdo](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
+* [Recursos de agente no AEM: Supervisor de conteúdo - Otimização de conteúdo](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/content-advisor/content-optimization/use-cases)
 
 ## Governança da marca
 
@@ -106,7 +106,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 
 **Informações relacionadas**
 
-* [Recursos de agente no AEM: governança da marca](https://experienceleague.adobe.com/pt-br/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
+* [Recursos de agente no AEM: governança da marca](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/ai-in-aem/agentic-capabilities/brand-governance/use-cases)
 
 ## Insights de dados
 
@@ -131,6 +131,7 @@ O Chat do Colaborador permite consultar, analisar e agir nos dados do [!DNL Expe
 | Fluxo de trabalho | Descrição | Habilidades | Aplicativo | Exemplos de Prompts |
 | --- | --- | --- | --- | --- |
 | [Criar públicos-alvo da linguagem natural](audiences/create-audience-from-natural-language.md) | Orquestrar a criação de público-alvo passo a passo com a aprovação do usuário em cada fase. Isso inclui públicos B2C e B2B. | `audience-creation-flow` | Real-Time CDP | &quot;Crie um público-alvo de usuários que compraram nos últimos 30 dias&quot; <br> &quot;Crie um segmento para membros de fidelidade de alto valor na Califórnia&quot; |
+| Criar um público-alvo com SQL (disponibilidade limitada) | Defina a associação de público usando SQL em conjuntos de dados do data lake, estime o tamanho do público, crie públicos com aprovação do usuário e agende atualizações de associação recorrentes | <!-- TODO: Confirm skill name --> | Adobe Experience Platform, Real-Time CDP | &quot;Crie um público-alvo de clientes cujo valor médio de pedido esteja entre os 10% principais de sua região&quot; <br> &quot;Crie um público-alvo de clientes que compraram nos últimos 90 dias, mas não nos últimos 30 dias&quot; <br> &quot;Atualize este público-alvo toda segunda-feira&quot; |
 | Criar definições do PQL | Reunir definições de público-alvo de propriedades XDM, eventos comportamentais ou públicos-alvo existentes; oferecer suporte à agregação e janelas de tempo | `segment-definition-assembly` | Real-Time CDP | &quot;Crie uma PQL para pessoas que visualizaram mais de 3 produtos, mas não compraram&quot; <br> &quot;Adicione uma janela de tempo de 7 dias à minha condição de evento&quot; |
 | Pesquisar e encontrar públicos-alvo | Encontre públicos-alvo por ID, nome, pesquisa semântica; detecte duplicatas e analise sobreposições; encontre públicos-alvo com base na definição do segmento | `audience-search` | Real-Time CDP | &quot;Localizar todos os públicos-alvo de fidelidade&quot; <br> &quot;Há uma duplicata do meu público-alvo de &#39;Compradores de Férias&#39;?&quot; |
 | Estimar tamanho do público | Estimar o alcance do perfil para uma expressão do PQL usando a API de visualização do Adobe Experience Platform com sondagem | `audience-size-estimate` | Real-Time CDP | &quot;Qual é o tamanho deste público-alvo?&quot; <br> &quot;Alcance estimado para esta expressão do PQL&quot; |
@@ -220,7 +221,7 @@ Use o Bate-papo com colegas de trabalho para gerenciar objetos de Decisão no Ad
 
 >[!AVAILABILITY]
 >
->O Gerenciador de Processos está em **beta**. Para saber mais sobre o Process Manager, leia a [Visão geral do Process Manager](https://experienceleague.adobe.com/pt-br/docs/experience-platform/process-manager/home).
+>O Gerenciador de Processos está em **beta**. Para saber mais sobre o Process Manager, leia a [Visão geral do Process Manager](https://experienceleague.adobe.com/en/docs/experience-platform/process-manager/home).
 
 | Fluxo de trabalho | Descrição | Habilidades | Aplicativo | Exemplos de Prompts |
 | --- | --- | --- | --- | --- |
@@ -307,8 +308,8 @@ Use o Bate-papo com colegas de trabalho para localizar e atualizar entregas, ger
 **Informações relacionadas**
 
 * [Introdução ao Adobe Campaign](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/get-started){target="_blank"} fornece uma visão geral do Adobe Campaign v8.
-* [Trabalhar com IA](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
-* [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/pt-br/docs/campaign-web/v8/start/ai-features){target="_blank"} explica como abrir o Colaborador no Campaign Web e lista os prompts sugeridos.
+* [Trabalhar com IA](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/ai-features){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
+* [Trabalhar com IA no Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} explica como abrir o Colaborador no Campaign Web e lista os prompts sugeridos.
 
 ## Otimização
 
@@ -358,7 +359,7 @@ Use o Bate-papo com colegas de trabalho para procurar, analisar e planejar exper
 | Resolução e vinculação da entidade | Use a pesquisa semântica e léxica para resolver menções de entidade a entidades reais do Experience Platform e descobrir campos XDM | `entity-linking` | Adobe Experience Platform | &quot;Resolver &#39;Compradores de Feriados&#39; para um público-alvo real&quot; <br> &quot;Encontre-me campos relacionados ao histórico de compras&quot; |
 | Gerenciar habilidades personalizadas | Salvar, modificar ou excluir habilidades reutilizáveis de propriedade do usuário que persistem entre as sessões | `manage-skill` | Todos os aplicativos qualificados | &quot;Salvar este fluxo de trabalho como uma habilidade&quot; <br> &quot;Excluir minha habilidade semanal de relatório&quot; <br> &quot;Transformar em uma habilidade reutilizável&quot; |
 | Monitorar a capacidade de transmissão e as violações | Verificar o uso atual e histórico da transmissão, a capacidade e o status de violação em sandboxes | `observability-streaming-capacity`, `observability-streaming-usage`, `observability-capacity-breaches` | Adobe Experience Platform | &quot;Qual é minha capacidade de streaming atual na minha sandbox atual?&quot; <br> &quot;Minha sandbox atual está excedendo os limites de capacidade na última semana?&quot; |
-| [Exibir resultados da avaliação de verificação de integridade](https://experienceleague.adobe.com/pt-br/docs/experience-platform/run-and-operate/health-checks/overview) | Visualize a avaliação de verificação de integridade mais recente para sua sandbox, examine uma verificação de falha e veja as entidades afetadas | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | &quot;O que há de errado na minha sandbox?&quot; <br> &quot;Conte-me sobre minha última avaliação de verificação de integridade&quot; <br> &quot;Quais são os problemas da verificação de descrição do namespace personalizado?&quot; |
+| [Exibir resultados da avaliação de verificação de integridade](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/health-checks/overview) | Visualize a avaliação de verificação de integridade mais recente para sua sandbox, examine uma verificação de falha e veja as entidades afetadas | `rao-view-latest-health-checks-assessment` | Adobe Experience Platform | &quot;O que há de errado na minha sandbox?&quot; <br> &quot;Conte-me sobre minha última avaliação de verificação de integridade&quot; <br> &quot;Quais são os problemas da verificação de descrição do namespace personalizado?&quot; |
 | Corrigir problemas de verificação de integridade | Corrija problemas de namespace de identidade, política de mesclagem e esquema sinalizados diretamente do chat, com sua aprovação antes que qualquer alteração seja feita | `rao-remediate-identity-namespace-description`, `rao-remediate-merge-policy-duplicate-name`, `rao-remediate-missing-audit-field-group`, `rao-remediate-default-merge-policy-naming` | Adobe Experience Platform | &quot;Corrigir descrições de namespace de identidade&quot; <br> &quot;Corrigir nomes de política de mesclagem duplicados&quot; <br> &quot;Corrigir esquemas que não têm o grupo de campos de auditoria&quot; <br> &quot;Corrigir nomeação de política de mesclagem padrão&quot; |
 
 ## Gerenciamento de dados
@@ -367,6 +368,7 @@ Use o Bate-papo com colegas de trabalho para procurar, analisar e planejar exper
 | --- | --- | --- | --- | --- |
 | [Encontrar dados que valham a pena otimizar ou limpar](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Saiba se seus dados do Evento de experiência podem ser otimizados identificando os maiores, menos usados ou esquecidos conjuntos de dados como candidatos para limpeza ou uma política de retenção de data lake | `List datasets` | Adobe Experience Platform | &quot;Sinto que meus dados podem ser otimizados&quot; <br> &quot;Ajude-me a entender o valor dos meus dados&quot; <br> &quot;Otimizar meus dados de sandbox&quot; <br> &quot;Limpar meus conjuntos de dados de sandbox&quot; |
 | [Investigar o uso e gerenciar a retenção de um conjunto de dados](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Depois de encontrar um conjunto de dados que mereça uma análise mais detalhada, descubra como ele é usado ativamente, modele o impacto de uma possível política de retenção de data lake e defina, altere ou remova essa política quando estiver pronto, com sua revisão e aprovação antes que algo mude | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;Quão ativamente meu conjunto de dados de Eventos da Web está sendo usado?&quot; <br> &quot;Qual seria o impacto se eu definisse um período de retenção de 60 dias nesse conjunto de dados?&quot; |
+| [Preparar e gerenciar dados com o SQL](./data-management/sql-data-prep.md) | Gerar SQL a partir da linguagem natural, visualizar os resultados da consulta, otimizar as consultas existentes, diagnosticar e corrigir erros de SQL e agendar consultas recorrentes com alertas | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;Escreva uma consulta SQL para resumir o envolvimento do cliente por tipo de evento&quot; <br> &quot;Otimizar esta consulta sem alterar seus resultados&quot; <br> &quot;Diagnosticar e corrigir este erro SQL&quot; <br> &quot;Agendar esta consulta para execução diária e alertar-me em caso de falha&quot; |
 
 ## Ferramentas de sandbox
 
