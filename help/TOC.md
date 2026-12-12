@@ -6,9 +6,9 @@ description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o c
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: cd35d1453d12adc8412fe50d20576fe71f6fe014
+source-git-commit: 75687e9280ae987f4b757d7330bb91f8fc8453ed
 workflow-type: tm+mt
-source-wordcount: '420'
+source-wordcount: '426'
 ht-degree: 19%
 ---
 
@@ -57,6 +57,7 @@ ht-degree: 19%
     - Integração de dados {#data-onboarding}
       - {hide-from-toc}[Integrar dados com o Colaborador](./agents/data-onboarding-skill.md)
     - Gerenciamento de dados {#data-management}
+      - [Preparar e gerenciar dados com o SQL](./chat/use-cases/data-management/sql-data-prep.md)
       - [Gerenciar retenção de data lake](./chat/use-cases/data-management/manage-data-lake-retention.md)
     - Públicos-alvo {#audiences}
       - [Avalie a integridade da plataforma e crie públicos-alvo](./chat/use-cases/audiences/create-audience-from-natural-language.md)
