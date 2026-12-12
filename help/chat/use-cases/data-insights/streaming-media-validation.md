@@ -64,7 +64,7 @@ Use esta habilidade para:
 
 ## Planejar, implementar e validar uma implementação de mídia de transmissão
 
->[!VIDEO](https://video.tv.adobe.com/v/3510441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510447/?captions=por_br&learn=on&enablevpops)
 
 ## Antes de começar
 
