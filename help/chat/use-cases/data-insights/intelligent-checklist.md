@@ -54,7 +54,7 @@ Use esta lista de verificação para:
 
 ## Planejar uma implementação do Customer Journey Analytics: plano passo a passo
 
->[!VIDEO](https://video.tv.adobe.com/v/3510420/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3510424/?captions=por_br&learn=on&enablevpops)
 
 ## Antes de começar
 
