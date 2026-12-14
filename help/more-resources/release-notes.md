@@ -7,7 +7,7 @@ product_v2:
 source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
 workflow-type: tm+mt
 source-wordcount: '223'
-ht-degree: 8%
+ht-degree: 79%
 ---
 # Notas de versão {#release-notes}
 
@@ -25,15 +25,15 @@ Gerencie créditos de colaborador e controle o uso em sua organização.
 
 ## 7 de dezembro de 2026 {#december-7-2026}
 
-Use o Coworker em seu idioma suportado e traduza o conteúdo para os mercados de destino.
+Use o Coworker em seu idioma compatível e traduza o conteúdo para os mercados de destino.
 
 | Recurso | Descrição |
 | --- | --- |
-| Disponibilidade global | Use uma experiência de produto localizada, converse com o Bate-papo do Colaborador nos idiomas compatíveis e traduza texto e rich text. Os idiomas de interface e conversa incluem inglês, espanhol, francês, alemão, italiano, português brasileiro, chinês simplificado, chinês tradicional, japonês e coreano. A habilidade de Localização de conteúdo oferece suporte a 21 idiomas, listados em [idiomas de tradução com suporte](/help/global-readiness.md#supported-translation-languages). O colega verifica os pares de tradução compatíveis antes da tradução. Para obter detalhes sobre o acesso, verifique a [disponibilidade de idioma](/help/global-readiness.md#language-availability). Saiba mais sobre [disponibilidade global](/help/global-readiness.md). |
+| Disponibilidade global | Use uma experiência de produto localizada, converse no chat do Coworker nos idiomas compatíveis e traduza texto e rich text. Os idiomas de interface e conversa incluem inglês, espanhol, francês, alemão, italiano, português brasileiro, chinês simplificado, chinês tradicional, japonês e coreano. A habilidade de Localização de conteúdo é compatível com 21 idiomas, listados em [idiomas de tradução compatíveis](/help/global-readiness.md#supported-translation-languages). O Coworker verifica os pares de tradução compatíveis antes de traduzir. Para obter detalhes sobre o acesso, revise a [disponibilidade de idioma](/help/global-readiness.md#language-availability). Saiba mais sobre [disponibilidade global](/help/global-readiness.md). |
 
 ## Notas de versão principais do CX Enterprise {#cx-enterprise-release-notes}
 
-* [notas de versão centrais do CX Enterprise](https://experienceleague.adobe.com/pt-br/docs/release-notes/experience-cloud/current): notas de versão atuais para aplicativos e serviços da Adobe CX Enterprise.
+* [Notas de versão centrais do CX Enterprise](https://experienceleague.adobe.com/pt-br/docs/release-notes/experience-cloud/current): notas de versão atuais para aplicativos e serviços do Adobe CX Enterprise.
 
 ## Mais ajuda sobre este tópico {#more-help}
 
