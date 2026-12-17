@@ -4,10 +4,10 @@ description: Saiba mais sobre versões e atualizações de recursos do Adobe CX 
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: 116901c19e93fe8d211cbc1f9545d706d574de83
+source-git-commit: 1350965af82c836f2d114a6edac1eab6e3fc1bbb
 workflow-type: tm+mt
-source-wordcount: '223'
-ht-degree: 79%
+source-wordcount: '226'
+ht-degree: 75%
 ---
 # Notas de versão {#release-notes}
 
@@ -29,7 +29,7 @@ Use o Coworker em seu idioma compatível e traduza o conteúdo para os mercados 
 
 | Recurso | Descrição |
 | --- | --- |
-| Disponibilidade global | Use uma experiência de produto localizada, converse no chat do Coworker nos idiomas compatíveis e traduza texto e rich text. Os idiomas de interface e conversa incluem inglês, espanhol, francês, alemão, italiano, português brasileiro, chinês simplificado, chinês tradicional, japonês e coreano. A habilidade de Localização de conteúdo é compatível com 21 idiomas, listados em [idiomas de tradução compatíveis](/help/global-readiness.md#supported-translation-languages). O Coworker verifica os pares de tradução compatíveis antes de traduzir. Para obter detalhes sobre o acesso, revise a [disponibilidade de idioma](/help/global-readiness.md#language-availability). Saiba mais sobre [disponibilidade global](/help/global-readiness.md). |
+| Disponibilidade global | Use uma experiência de produto localizada, converse no chat do Coworker nos idiomas compatíveis e traduza texto e rich text. Os idiomas de interface e conversa incluem inglês, espanhol, francês, alemão, italiano, português brasileiro, chinês simplificado, chinês tradicional, japonês e coreano. A habilidade de Localização de conteúdo é compatível com 21 idiomas, listados em [idiomas de tradução compatíveis](/help/global-readiness.md#supported-translation-languages). O colaborador verifica os pares de idiomas de origem e de destino compatíveis antes da tradução. Para obter detalhes sobre o acesso, revise a [disponibilidade de idioma](/help/global-readiness.md#language-availability). Saiba mais sobre [disponibilidade global](/help/global-readiness.md). |
 
 ## Notas de versão principais do CX Enterprise {#cx-enterprise-release-notes}
 
