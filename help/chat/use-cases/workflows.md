@@ -308,7 +308,7 @@ Use o Bate-papo com colegas de trabalho para localizar e atualizar entregas, ger
 **Informações relacionadas**
 
 * [Introdução ao Adobe Campaign](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/get-started){target="_blank"} fornece uma visão geral do Adobe Campaign v8.
-* [Colaborador](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/coworker){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
+* [Colaborador](https://experienceleague.adobe.com/pt-br/docs/campaign/campaign-v8/new/coworker){target="_blank"} fornece uma visão geral do Colaborador e das habilidades disponíveis no Adobe Campaign v8.
 * [Colaborador na Web do Campaign](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/coworker){target="_blank"} explica como abrir o Colaborador na Web do Campaign e lista os prompts sugeridos.
 
 ## Otimização
