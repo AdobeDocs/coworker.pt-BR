@@ -32,7 +32,7 @@ Executar Consulta SQL do Distiller aceita uma única instrução `SELECT` ou `WI
 | Outras instruções que gravam ou alteram dados | Não |
 | Várias instruções em uma solicitação | Não |
 
-A opção Executar Consulta SQL do Distiller não oferece suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+A opção Executar Consulta SQL do Distiller não oferece suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
 
 ## Limites {#limits}
 
@@ -57,7 +57,7 @@ Enquanto você refina uma consulta, a habilidade [Preparo de Dados SQL](../data-
 
 Se a consulta produzir mais linhas de resultado do que o limite permite, o Co-worker retornará apenas as linhas até esse limite. Um resultado com exatamente quantas linhas quanto o limite ainda pode ser concluído.
 
-Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
 
 ### Simultaneidade {#concurrency}
 

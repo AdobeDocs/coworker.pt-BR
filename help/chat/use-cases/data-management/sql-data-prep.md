@@ -10,7 +10,7 @@ ht-degree: 1%
 ---
 # Preparar e gerenciar dados com o SQL
 
-Prepare e gerencie seus dados do Adobe Experience Platform com SQL usando prompts em linguagem natural no Adobe CX Enterprise Coworker. Use a habilidade do Preparo de Dados SQL para gerar, visualizar, otimizar, solucionar problemas e agendar consultas do [Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) em uma conversa.
+Prepare e gerencie seus dados do Adobe Experience Platform com SQL usando prompts em linguagem natural no Adobe CX Enterprise Coworker. Use a habilidade do Preparo de Dados SQL para gerar, visualizar, otimizar, solucionar problemas e agendar consultas do [Data Distiller](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/data-distiller/overview) em uma conversa.
 
 >[!AVAILABILITY]
 >
@@ -26,13 +26,13 @@ Antes de usar o Preparo de Dados SQL no Co-worker, verifique se você tem:
 
 ## Introdução {#get-started}
 
-Para começar, abra o Colaborador e informe uma solicitação em linguagem natural que descreva a tarefa SQL ou o resultado que você deseja atingir. Você também pode iniciar uma conversa entre colegas diretamente da [Interface do Usuário do Serviço de Consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/overview).
+Para começar, abra o Colaborador e informe uma solicitação em linguagem natural que descreva a tarefa SQL ou o resultado que você deseja atingir. Você também pode iniciar uma conversa entre colegas diretamente da [Interface do Usuário do Serviço de Consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/overview).
 
 Você pode identificar os conjuntos de dados que deseja usar em sua solicitação. Se forem necessárias informações adicionais para concluir a tarefa, o Colaborador poderá fazer perguntas de acompanhamento antes de continuar.
 
 Depois que o Colaborador gerar ou atualizar o SQL, você poderá continuar a conversa para visualizar os resultados, refinar a consulta, salvá-la ou agendá-la para execução recorrente.
 
-Para obter orientação sobre como usar a interface do Colaborador, consulte o [Guia da Interface do Colaborador](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Para obter orientação sobre como usar a interface do Colaborador, consulte o [Guia da Interface do Colaborador](https://experienceleague.adobe.com/pt-br/docs/coworker/content/chat/ui-guide).
 
 ## Recursos compatíveis {#supported-capabilities}
 
@@ -59,7 +59,7 @@ Por exemplo, você pode:
 
 O colaborador pode fazer perguntas de acompanhamento quando informações adicionais são necessárias, como identificar o conjunto de dados apropriado ou confirmar o fuso horário de um agendamento.
 
-Uma pré-visualização de consulta retorna até cinco linhas. Para executar e trabalhar com consultas diretamente no Experience Platform, consulte o [Guia da interface do Editor de Consultas](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide).
+Uma pré-visualização de consulta retorna até cinco linhas. Para executar e trabalhar com consultas diretamente no Experience Platform, consulte o [Guia da interface do Editor de Consultas](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/user-guide).
 
 Para executar uma consulta somente leitura e recuperar os resultados além do limite de visualização no Colaborador, consulte [Executar Consulta SQL do Distiller](../data-insights/sql-execution.md).
 
@@ -132,7 +132,7 @@ Se a consulta fornecida já estiver otimizada, o Colaborador poderá determinar 
 
 O SQL gerado pelo recurso de criação do SQL já está otimizado. Não é necessário enviar o SQL recém-gerado separadamente para otimização.
 
-Para obter a sintaxe SQL e os comandos com suporte, consulte a [Referência SQL do Serviço de Consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview).
+Para obter a sintaxe SQL e os comandos com suporte, consulte a [Referência SQL do Serviço de Consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/overview).
 
 ### Diagnosticar e corrigir erros SQL {#diagnose-sql-errors}
 
@@ -175,7 +175,7 @@ Depois que você confirmar os detalhes de agendamento necessários, o Colaborado
 
 ![Resposta do colaborador confirmando uma consulta SQL agendada, incluindo o modelo salvo, o agendamento, o fuso horário, a data final, o status do agendamento e o alerta de falha.](../../assets/sql-data-prep/schedule-query.png)
 
-Para obter informações detalhadas sobre agendamentos de consulta, configurações de recorrência, conjuntos de dados de saída e alertas, consulte [Agendamentos de consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules).
+Para obter informações detalhadas sobre agendamentos de consulta, configurações de recorrência, conjuntos de dados de saída e alertas, consulte [Agendamentos de consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/query-schedules).
 
 ## Próximas etapas {#next-steps}
 
@@ -186,7 +186,7 @@ Para usar suas consultas SQL em outros workflows do Co-worker, consulte os segui
 
 Para obter mais informações sobre os recursos subjacentes do Data Distiller e do Serviço de consulta, consulte os seguintes guias:
 
-- [Visão geral do Data Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview)
-- [Guia da interface do Editor de consultas](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/user-guide)
-- [Agendamentos de consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/query-schedules)
-- [Referência SQL do serviço de consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/overview)
+- [Visão geral do Data Distiller](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/data-distiller/overview)
+- [Guia da interface do Editor de consultas](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/user-guide)
+- [Agendamentos de consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/query-schedules)
+- [Referência SQL do serviço de consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/sql/overview)
