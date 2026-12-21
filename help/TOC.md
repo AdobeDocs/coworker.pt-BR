@@ -6,9 +6,9 @@ description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o c
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 71888bd132daf8a826d611d39839a73161421c84
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '435'
+source-wordcount: '437'
 ht-degree: 19%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 19%
     - Insights de dados {#data-insights}
       - [Sobre análise de dados](./chat/use-cases/data-insights/analytics-overview.md)
       - [Introdução à análise de dados](./chat/use-cases/data-insights/analytics-chat.md)
-      - [Executar consultas](./chat/use-cases/data-insights/sql-execution.md)
+      - [Executar consultas SQL do Distiller](./chat/use-cases/data-insights/sql-execution.md)
       - Implementação e administração inteligentes {#intelligent-implementation-and-administration}
         - [Visão geral](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Planejar a implementação](./chat/use-cases/data-insights/implementation-guide.md)

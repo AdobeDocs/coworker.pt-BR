@@ -1,26 +1,26 @@
 ---
-title: Executar consulta no colaborador
-description: Saiba como executar consultas SQL somente leitura no Co-Worker, entender limites de execução e solucionar problemas de resultados e falhas de consultas.
+title: Executar Consulta SQL do Distiller no Colaborador
+description: Saiba como executar consultas SQL do Distiller somente leitura no Coworker, entender os limites de execução e solucionar problemas de resultados e falhas de consultas.
 keywords: Colaborador, Executar consulta, SQL, Serviço de consulta, consultas somente leitura
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: c14cace0b3d4361f0bd018a378993e9f96e9cbf3
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '699'
+source-wordcount: '697'
 ht-degree: 2%
 ---
-# Executar consulta no colaborador
+# Executar Consulta SQL do Distiller no Colaborador
 
 >[!AVAILABILITY]
 >
->Executar consulta estará disponível com capacidade limitada até 1º de fevereiro de 2027. Se precisar de acesso antes disso, entre em contato com a equipe de conta.
+>Executar Distiller SQL Query estará disponível com capacidade limitada até 1º de fevereiro de 2027. Se precisar de acesso antes disso, entre em contato com a equipe de conta.
 
-Para responder uma pergunta sobre seus dados do Adobe Experience Platform, faça-a no Adobe CX Enterprise Coworker. Você pode revisar o SQL e usar Executar Consulta para obter a resposta na mesma conversa. Executar consulta executa consultas somente leitura no Serviço de consulta.
+Para responder uma pergunta sobre seus dados do Adobe Experience Platform, faça-a no Adobe CX Enterprise Coworker. Você pode revisar o SQL e usar Executar Consulta Distiller SQL para obter a resposta na mesma conversa. Executar Consulta Distiller SQL executa consultas somente leitura no Serviço de consulta.
 
 Por exemplo, pergunte &quot;Quantos registros há no meu conjunto de dados `web_events`?&quot; Revise o SQL gerado pelo Co-worker e peça ao Co-worker para executá-lo. A consulta retorna uma linha que contém o número total de registros no conjunto de dados.
 
 ## Instruções suportadas {#read-only}
 
-Executar Consulta aceita uma única instrução `SELECT` ou `WITH ... SELECT` por solicitação. Ele rejeita instruções que gravam ou alteram dados e solicitações que contêm mais de uma instrução.
+Executar Consulta SQL do Distiller aceita uma única instrução `SELECT` ou `WITH ... SELECT` por solicitação. Ele rejeita instruções que gravam ou alteram dados e solicitações que contêm mais de uma instrução.
 
 | Declaração | Suportado |
 | --- | --- |
@@ -32,11 +32,11 @@ Executar Consulta aceita uma única instrução `SELECT` ou `WITH ... SELECT` po
 | Outras instruções que gravam ou alteram dados | Não |
 | Várias instruções em uma solicitação | Não |
 
-Execute Query não dá suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
+A opção Executar Consulta SQL do Distiller não oferece suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
 
 ## Limites {#limits}
 
-Os seguintes limites se aplicam a Executar consulta.
+Os limites a seguir se aplicam a Executar Consulta Distiller SQL.
 
 ### Tempo de execução {#runtime}
 
@@ -44,11 +44,11 @@ O colaborador aguarda até 10 minutos para um resultado de consulta. Se a consul
 
 Para reduzir o tempo de execução, adicione filtros, restrinja o intervalo de datas ou selecione apenas as colunas necessárias.
 
-Executar Consulta é executado em um cluster quente do Serviço de Consulta interativo a um custo insignificante. Criar um público-alvo e executar cada atualização de público-alvo agendada consome horas de computação do Data Distiller.
+Executar Consulta SQL do Distiller é executado em um cluster de Serviço de Consulta interativo quente a um custo negligenciável. Criar um público-alvo e executar cada atualização de público-alvo agendada consome horas de computação do Data Distiller.
 
 ### Tamanho do resultado {#result-size}
 
-Enquanto você refina uma consulta, a [Preparação de Dados SQL](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) pode visualizar até cinco linhas. Quando você executa a consulta com Executar consulta, os seguintes limites se aplicam ao resultado.
+Enquanto você refina uma consulta, a habilidade [Preparo de Dados SQL](../data-management/sql-data-prep.md) pode visualizar até cinco linhas. Quando você executa a consulta com Executar Consulta Distiller SQL, os seguintes limites se aplicam ao resultado.
 
 | Configuração | Valor |
 | --- | --- |
@@ -57,11 +57,11 @@ Enquanto você refina uma consulta, a [Preparação de Dados SQL](https://experi
 
 Se a consulta produzir mais linhas de resultado do que o limite permite, o Co-worker retornará apenas as linhas até esse limite. Um resultado com exatamente quantas linhas quanto o limite ainda pode ser concluído.
 
-Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
+Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
 
 ### Simultaneidade {#concurrency}
 
-Execute Query e a interface do usuário do Serviço de consulta compartilham o pool de sessão interativa para a sandbox. Os queries de qualquer interface podem usar todas as sessões disponíveis.
+Executar Consulta SQL do Distiller e a interface do usuário do Serviço de Consulta compartilham o pool de sessões interativas para a sandbox. Os queries de qualquer interface podem usar todas as sessões disponíveis.
 
 Se o pool estiver cheio, o Co-worker aguardará e tentará novamente uma vez automaticamente.
 
@@ -84,5 +84,5 @@ Use essa tabela se a consulta falhar ou retornar menos linhas do que o esperado.
 
 Para workflows relacionados do Colaborador, consulte os seguintes guias:
 
-- [Preparação de dados SQL no Co-worker](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [Preparar e gerenciar dados com o SQL](../data-management/sql-data-prep.md)
 - [Criar um público-alvo com SQL no Co-worker](../audiences/create-audience.md)

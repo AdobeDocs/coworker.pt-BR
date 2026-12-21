@@ -3,9 +3,9 @@ title: Criar um público-alvo com SQL no Co-worker
 description: Saiba como definir e dimensionar um público-alvo do SQL no Colaborador, confirmar um build do Data Distiller e agendar atualizações de público-alvo.
 keywords: Colaborador, Criar público, SQL, Distiller de dados, atualização de público
 solution: Experience Platform,Real-Time Customer Data Platform,CX Enterprise
-source-git-commit: 69cece8cc09f3233b13d8ece6227f7777f98f473
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1699'
+source-wordcount: '1688'
 ht-degree: 1%
 ---
 # Criar um público-alvo com SQL no Co-worker
@@ -132,5 +132,5 @@ Use esta tabela para identificar e resolver problemas comuns com os públicos-al
 
 Use estes guias para preparar e verificar o query que define seu público-alvo:
 
-- [Preparação de Dados SQL no Colaborador](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra como gravar, visualizar e refinar seu SQL.
-- [Executar Consulta no Colaborador](../data-insights/sql-execution.md) mostra como executar uma consulta somente leitura e inspecionar os resultados antes de criar o público-alvo.
+- [Preparar e gerenciar dados com SQL](../data-management/sql-data-prep.md) mostra como gravar, visualizar e refinar seu SQL.
+- [Executar Consulta SQL do Distiller no Colaborador](../data-insights/sql-execution.md) mostra como executar uma consulta somente leitura e inspecionar os resultados antes de criar o público-alvo.
