@@ -6,9 +6,9 @@ description: Saiba mais sobre as ferramentas de IA no CX Enterprise. Melhore o c
 role: Admin,User,Developer,Leader
 auto-video-transcripts: true
 autotag-review: '2026-12-07T23:10:33.149Z'
-source-git-commit: 36c6e97902389c2e888fbfc103d240d40404d97e
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '437'
 ht-degree: 19%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 19%
     - Insights de dados {#data-insights}
       - [Sobre análise de dados](./chat/use-cases/data-insights/analytics-overview.md)
       - [Introdução à análise de dados](./chat/use-cases/data-insights/analytics-chat.md)
+      - [Executar consultas SQL do Distiller](./chat/use-cases/data-insights/sql-execution.md)
       - Implementação e administração inteligentes {#intelligent-implementation-and-administration}
         - [Visão geral](./chat/use-cases/data-insights/data-governance-and-validation.md)
         - [Planejar a implementação](./chat/use-cases/data-insights/implementation-guide.md)
@@ -62,6 +63,7 @@ ht-degree: 19%
     - Públicos-alvo {#audiences}
       - [Avalie a integridade da plataforma e crie públicos-alvo](./chat/use-cases/audiences/create-audience-from-natural-language.md)
       - [Da ideia para o público-alvo pronto para ativação](./chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker.md)
+      - [Criar um público-alvo com SQL](./chat/use-cases/audiences/create-audience.md)
       - [Por que meu público-alvo teve um pico/queda?](./chat/use-cases/audiences/why-your-audience-size-changed.md)
       - [Criar e validar públicos-alvo do Adobe Campaign v8](./chat/use-cases/audiences/build-and-validate-adobe-campaign-v8-audiences-technical-video.md)
     - Jornadas {#journeys}

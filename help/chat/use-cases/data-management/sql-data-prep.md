@@ -3,29 +3,30 @@ title: Preparar e gerenciar dados com o SQL
 description: Saiba como gerar, visualizar, otimizar, solucionar problemas e agendar consultas SQL no Colaborador usando o Data Distiller.
 keywords: Colaborador, SQL, Data Distiller, Serviço de consulta, preparação de dados SQL, agendamento de consultas
 solution: Experience Platform,CX Enterprise
-source-git-commit: dbf7fcb4bef28ceee19b5e30feef5ff50ecb0988
+source-git-commit: 3980114b9b65cd13f514f82d732baac233753b3f
 workflow-type: tm+mt
-source-wordcount: '1091'
+source-wordcount: '1379'
 ht-degree: 1%
 ---
 # Preparar e gerenciar dados com o SQL
 
-Prepare e gerencie seus dados do Adobe Experience Platform com SQL usando prompts em linguagem natural no Adobe CX Enterprise Coworker. Use a Preparação de Dados SQL para gerar, visualizar, otimizar, solucionar problemas e agendar consultas do [Data Distiller](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/data-distiller/overview) em uma conversa.
+Prepare e gerencie seus dados do Adobe Experience Platform com SQL usando prompts em linguagem natural no Adobe CX Enterprise Coworker. Use a habilidade do Preparo de Dados SQL para gerar, visualizar, otimizar, solucionar problemas e agendar consultas do [Data Distiller](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/data-distiller/overview) em uma conversa.
 
 >[!AVAILABILITY]
 >
->A Preparação de Dados SQL no Colaborador está disponível com Disponibilidade Limitada.
+>O Preparo de Dados SQL no Co-worker está disponível com Disponibilidade Limitada.
 
 ## Pré-requisitos {#prerequisites}
 
-Antes de usar a Preparação de Dados SQL no Colaborador, verifique se você tem:
+Antes de usar o Preparo de Dados SQL no Co-worker, verifique se você tem:
 
 - Um direito ao Data Distiller.
 - Acesso ao colaborador.
+- Acesso aos conjuntos de dados, consultas ou modelos que deseja usar.
 
 ## Introdução {#get-started}
 
-Para começar, abra o Colaborador e informe uma solicitação em linguagem natural que descreva a tarefa SQL ou o resultado que você deseja atingir.
+Para começar, abra o Colaborador e informe uma solicitação em linguagem natural que descreva a tarefa SQL ou o resultado que você deseja atingir. Você também pode iniciar uma conversa entre colegas diretamente da [Interface do Usuário do Serviço de Consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/overview).
 
 Você pode identificar os conjuntos de dados que deseja usar em sua solicitação. Se forem necessárias informações adicionais para concluir a tarefa, o Colaborador poderá fazer perguntas de acompanhamento antes de continuar.
 
@@ -35,7 +36,7 @@ Para obter orientação sobre como usar a interface do Colaborador, consulte o [
 
 ## Recursos compatíveis {#supported-capabilities}
 
-Você pode usar a Preparação de Dados SQL para as seguintes tarefas:
+Você pode usar o Preparo de Dados SQL para as seguintes tarefas:
 
 | Recurso | Descrição |
 | --- | --- |
@@ -46,7 +47,7 @@ Você pode usar a Preparação de Dados SQL para as seguintes tarefas:
 
 ## Preparar e gerenciar consultas SQL {#work-with-sql-data-preparation}
 
-Combine recursos de Preparação de Dados SQL na mesma conversa de Colaborador para refinar uma consulta e agendá-la para execução recorrente.
+Combine recursos de Preparo de dados SQL na mesma conversa de colega para refinar uma consulta e agendá-la para execução recorrente.
 
 Por exemplo, você pode:
 
@@ -60,7 +61,7 @@ O colaborador pode fazer perguntas de acompanhamento quando informações adicio
 
 Uma pré-visualização de consulta retorna até cinco linhas. Para executar e trabalhar com consultas diretamente no Experience Platform, consulte o [Guia da interface do Editor de Consultas](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/user-guide).
 
-<!-- To run a read-only query and retrieve more rows in Coworker, use [Execute Query](../data-insights/sql-execution.md). -->
+Para executar uma consulta somente leitura e recuperar os resultados além do limite de visualização no Colaborador, consulte [Executar Consulta SQL do Distiller](../data-insights/sql-execution.md).
 
 ![Resposta do colaborador mostrando uma visualização de cinco linhas dos resultados da consulta SQL e opções para salvar a consulta como modelo ou agendá-la para execução recorrente.](../../assets/sql-data-prep/query-preview.png)
 
@@ -78,10 +79,25 @@ O colaborador retorna o SQL gerado e pode executar a consulta para visualizar os
 
 ![Resposta do colaborador mostrando o SQL gerado para resumir o envolvimento do cliente por tipo de evento, seguida por uma visualização da tabela do total de eventos e clientes únicos e uma análise dos resultados.](../../assets/sql-data-prep/authoring-result.png)
 
+#### Responder ao questionário de geração SQL {#sql-questionnaire}
+
+Ao iniciar a geração de SQL do Serviço de Consulta, o Colaborador pode apresentar um painel **[!UICONTROL Perguntas]** para coletar os requisitos de consulta antes de gerar SQL.
+
+As guias de entrada são opcionais. Select **[!UICONTROL Avançar]** para alternar entre guias ou selecione **[!UICONTROL Ignorar questionário]** para continuar a conversa sem concluir o questionário.
+
+| Tabulação | O que fornecer |
+| --- | --- |
+| **[!UICONTROL Meta]** | Escolha o tipo de consulta que deseja gerar: **[!UICONTROL Agregar/relatar]** para resumir dados; **[!UICONTROL Criar um público-alvo]** para preparar SQL para um público do Data Distiller; **[!UICONTROL Transformar/preparar dados]** para limpar, unir ou remodelar dados; ou **[!UICONTROL Explorar/ad hoc]** para investigar ou obter dados de amostra. |
+| **[!UICONTROL Dados do Source]** | Insira um ou mais nomes de conjunto de dados ou tabela. |
+| **[!UICONTROL Detalhes]** | Descreva a lógica, os filtros, o intervalo de tempo ou a saída necessários em linguagem simples. |
+
+Na guia **[!UICONTROL Avaliação]**, verifique suas respostas antes de enviá-las. O Colaborador resume suas necessidades e continua trabalhando na consulta. Você pode refinar o SQL fornecendo instruções adicionais na conversa.
 
 ### Otimizar SQL existente {#optimize-sql}
 
-Para melhorar o desempenho de uma consulta existente do Data Distiller sem alterar seus resultados pretendidos, peça ao Colaborador para otimizar o SQL.
+Para melhorar o desempenho de uma consulta existente do Data Distiller sem alterar seus resultados pretendidos, peça ao Colaborador para otimizar o SQL. As melhorias de desempenho também podem reduzir o consumo de computação do Data Distiller.
+
+Quando você inicia a otimização do Serviço de consulta, o Colaborador resolve e valida a consulta, verifica as políticas de proteção aplicáveis e avalia o SQL em busca de possíveis melhorias de desempenho.
 
 Você pode pedir ao Colaborador para explicar as alterações, comparar o SQL original e otimizado e fornecer informações de validação ou de plano de consulta.
 
@@ -163,10 +179,10 @@ Para obter informações detalhadas sobre agendamentos de consulta, configuraç�
 
 ## Próximas etapas {#next-steps}
 
-<!-- To use your SQL queries in other Coworker workflows, see the following guides: -->
+Para usar suas consultas SQL em outros workflows do Co-worker, consulte os seguintes guias:
 
-<!-- - [Execute Query in Coworker](../data-insights/sql-execution.md) to run read-only SQL queries and inspect the results. -->
-<!-- - [Create an audience with SQL in Coworker](../audiences/create-audience.md) to define, create, and refresh audiences using data lake datasets. -->
+- [Execute a Consulta SQL do Distiller no Colaborador](../data-insights/sql-execution.md) para executar consultas SQL somente leitura e inspecionar os resultados.
+- [Crie um público-alvo com SQL no Colaborador](../audiences/create-audience.md) para definir, criar e atualizar públicos-alvo usando conjuntos de dados do data lake.
 
 Para obter mais informações sobre os recursos subjacentes do Data Distiller e do Serviço de consulta, consulte os seguintes guias:
 

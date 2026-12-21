@@ -4,7 +4,7 @@ title: Fluxos de Trabalho de Chat de Colaborador
 product_v2:
   - id: fdae8433-07cd-42e7-acce-738afe63f6bb
     internal-label: Coworker
-source-git-commit: d3d58b50079f047ebf3d8713fb0ed1a4431d01f7
+source-git-commit: ddbc7bef9c57eb74ee031677ee56de685d50881c
 workflow-type: tm+mt
 source-wordcount: '9613'
 ht-degree: 6%
@@ -368,7 +368,7 @@ Use o Bate-papo com colegas de trabalho para procurar, analisar e planejar exper
 | --- | --- | --- | --- | --- |
 | [Encontrar dados que valham a pena otimizar ou limpar](./data-management/manage-data-lake-retention.md#find-data-worth-optimizing) | Saiba se seus dados do Evento de experiência podem ser otimizados identificando os maiores, menos usados ou esquecidos conjuntos de dados como candidatos para limpeza ou uma política de retenção de data lake | `List datasets` | Adobe Experience Platform | &quot;Sinto que meus dados podem ser otimizados&quot; <br> &quot;Ajude-me a entender o valor dos meus dados&quot; <br> &quot;Otimizar meus dados de sandbox&quot; <br> &quot;Limpar meus conjuntos de dados de sandbox&quot; |
 | [Investigar o uso e gerenciar a retenção de um conjunto de dados](./data-management/manage-data-lake-retention.md#check-how-actively-a-dataset-is-used) | Depois de encontrar um conjunto de dados que mereça uma análise mais detalhada, descubra como ele é usado ativamente, modele o impacto de uma possível política de retenção de data lake e defina, altere ou remova essa política quando estiver pronto, com sua revisão e aprovação antes que algo mude | `Analyze dataset usage`, `Analyze dataset retention`, `Manage dataset retention` | Adobe Experience Platform | &quot;Quão ativamente meu conjunto de dados de Eventos da Web está sendo usado?&quot; <br> &quot;Qual seria o impacto se eu definisse um período de retenção de 60 dias nesse conjunto de dados?&quot; |
-| [Preparar e gerenciar dados com o SQL](./data-management/sql-data-prep.md) | Gerar SQL a partir da linguagem natural, visualizar os resultados da consulta, otimizar as consultas existentes, diagnosticar e corrigir erros de SQL e agendar consultas recorrentes com alertas | <!-- TODO: Confirm skill names --> | Adobe Experience Platform | &quot;Escreva uma consulta SQL para resumir o envolvimento do cliente por tipo de evento&quot; <br> &quot;Otimizar esta consulta sem alterar seus resultados&quot; <br> &quot;Diagnosticar e corrigir este erro SQL&quot; <br> &quot;Agendar esta consulta para execução diária e alertar-me em caso de falha&quot; |
+| [Preparar e gerenciar dados com o SQL](./data-management/sql-data-prep.md) | Gerar SQL a partir da linguagem natural, visualizar os resultados da consulta, otimizar as consultas existentes, diagnosticar e corrigir erros de SQL e agendar consultas recorrentes com alertas | `SQL Data Prep` | Adobe Experience Platform | &quot;Escreva uma consulta SQL para resumir o envolvimento do cliente por tipo de evento&quot; <br> &quot;Otimizar esta consulta sem alterar seus resultados&quot; <br> &quot;Diagnosticar e corrigir este erro SQL&quot; <br> &quot;Agendar esta consulta para execução diária e alertar-me em caso de falha&quot; |
 
 ## Ferramentas de sandbox
 
