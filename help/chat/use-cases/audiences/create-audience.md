@@ -132,5 +132,5 @@ Use esta tabela para identificar e resolver problemas comuns com os públicos-al
 
 Use estes guias para preparar e verificar o query que define seu público-alvo:
 
-- [Preparação de Dados SQL no Colaborador](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra como gravar, visualizar e refinar seu SQL.
+- [Preparação de Dados SQL no Colaborador](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) mostra como gravar, visualizar e refinar seu SQL.
 - [Executar Consulta no Colaborador](../data-insights/sql-execution.md) mostra como executar uma consulta somente leitura e inspecionar os resultados antes de criar o público-alvo.

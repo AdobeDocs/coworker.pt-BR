@@ -32,7 +32,7 @@ Executar Consulta aceita uma única instrução `SELECT` ou `WITH ... SELECT` po
 | Outras instruções que gravam ou alteram dados | Não |
 | Várias instruções em uma solicitação | Não |
 
-Execute Query não dá suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Execute Query não dá suporte a gravações ou exportações grandes. Para salvar os resultados da consulta como um conjunto de dados do Experience Platform, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
 
 ## Limites {#limits}
 
@@ -48,7 +48,7 @@ Executar Consulta é executado em um cluster quente do Serviço de Consulta inte
 
 ### Tamanho do resultado {#result-size}
 
-Enquanto você refina uma consulta, a [Preparação de Dados SQL](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) pode visualizar até cinco linhas. Quando você executa a consulta com Executar consulta, os seguintes limites se aplicam ao resultado.
+Enquanto você refina uma consulta, a [Preparação de Dados SQL](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep) pode visualizar até cinco linhas. Quando você executa a consulta com Executar consulta, os seguintes limites se aplicam ao resultado.
 
 | Configuração | Valor |
 | --- | --- |
@@ -57,7 +57,7 @@ Enquanto você refina uma consulta, a [Preparação de Dados SQL](https://experi
 
 Se a consulta produzir mais linhas de resultado do que o limite permite, o Co-worker retornará apenas as linhas até esse limite. Um resultado com exatamente quantas linhas quanto o limite ainda pode ser concluído.
 
-Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/en/docs/experience-platform/query/ui/create-datasets).
+Se você precisar do número total de registros correspondentes, peça ao Co-worker para executar uma consulta de `COUNT(*)` com os mesmos filtros. Para ver os totais por categoria, agregue os dados com `GROUP BY`. Para inspecionar registros individuais, refine a consulta com um filtro. Para salvar os resultados da consulta como um conjunto de dados, consulte [Gerar conjuntos de dados de saída a partir dos resultados da consulta](https://experienceleague.adobe.com/pt-br/docs/experience-platform/query/ui/create-datasets).
 
 ### Simultaneidade {#concurrency}
 
@@ -84,5 +84,5 @@ Use essa tabela se a consulta falhar ou retornar menos linhas do que o esperado.
 
 Para workflows relacionados do Colaborador, consulte os seguintes guias:
 
-- [Preparação de dados SQL no Co-worker](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
+- [Preparação de dados SQL no Co-worker](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/sql-data-prep)
 - [Criar um público-alvo com SQL no Co-worker](../audiences/create-audience.md)
