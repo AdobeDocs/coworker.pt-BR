@@ -1,5 +1,5 @@
 ---
-title: Gerenciar a retenção do Data Lake
+title: Gerencie a retenção de data lake com habilidades de agilidade no gerenciamento de dados
 description: Saiba como usar o CX Coworker para identificar dados do evento de experiência que merecem ser otimizados, analisar o uso do conjunto de dados e o impacto da retenção e gerenciar as políticas de retenção do data lake.
 role: Developer
 level: Beginner, Intermediate
@@ -7,20 +7,20 @@ doc-type: Feature Video
 duration: 160
 last-substantial-update: 2026-10-09
 jira: KT-22762
-source-git-commit: 0ef1f562174f53393bab97a0d0c91c666810aa20
+source-git-commit: e8dc630f0e39e274676bc3dc8340cd7c0a1b0f34
 workflow-type: tm+mt
-source-wordcount: '1316'
+source-wordcount: '1329'
 ht-degree: 1%
 ---
-# Gerenciar retenção de data lake
+# Gerencie a retenção de data lake com habilidades de agilidade no gerenciamento de dados {#manage-data-lake-retention}
 
-Use o CX Coworker para entender o valor dos dados do Evento de experiência em sua sandbox e identificar os dados que podem se beneficiar da otimização. Você pode começar com uma solicitação ampla, como pedir ao Coworker para otimizar seus dados de sandbox ou limpar conjuntos de dados. O Colaborador usa o Agente de gerenciamento de dados para exibir conjuntos de dados que merecem ser investigados, analisar como ativamente um conjunto de dados é usado, modelar o impacto de um período de retenção e, quando apropriado, ajudar você a gerenciar sua política de retenção de data lake.
+Use o CX Coworker para entender o valor dos dados do Evento de experiência em sua sandbox e identificar os dados que podem se beneficiar da otimização. Você pode começar com uma solicitação ampla, como pedir ao Coworker para otimizar seus dados de sandbox ou limpar conjuntos de dados. O Colaborador usa habilidades de agente de gerenciamento de dados para exibir conjuntos de dados que merecem ser investigados, analisar a atividade de uso de um conjunto de dados, modelar o impacto de um período de retenção e, quando apropriado, ajudar a gerenciar a política de retenção de data lake.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504100?captions=por_br&learn=on)
 
 ## Antes de começar {#before-you-begin}
 
-Verifique se você está trabalhando na sandbox que contém os conjuntos de dados que deseja revisar. Você também precisa de acesso ao Agente de gerenciamento de dados e às permissões necessárias do Adobe Experience Platform. Consulte [pré-requisitos do Agente de Gerenciamento de Dados](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
+Verifique se você está trabalhando na sandbox que contém os conjuntos de dados que deseja revisar. Você também precisa de acesso a habilidades de agente de gerenciamento de dados e às permissões necessárias do Adobe Experience Platform. Consulte [Pré-requisitos de habilidades de agentes de gerenciamento de dados](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management#prerequisites).
 
 ## Otimizar dados em sua sandbox {#optimize-data-in-your-sandbox}
 
@@ -99,7 +99,7 @@ Exemplo de prompts:
 
 ## Práticas recomendadas {#best-practices}
 
-Lembre-se das seguintes práticas ao usar o Agente de gerenciamento de dados:
+Lembre-se das seguintes práticas ao usar habilidades de agente de gerenciamento de dados:
 
 - **Comece com uma meta ampla.** Se você não souber qual conjunto de dados precisa de atenção, peça ao Coworker para ajudá-lo a entender o valor dos dados ou otimizá-los na sandbox. Use a habilidade Listar conjuntos de dados para identificar conjuntos de dados com sinais que sugerem uso baixo ou nenhum uso recente antes de analisar um conjunto de dados individual.
 - **Revise a visualização do impacto antes de confirmar.** Analise o que seria mantido e removido antes de aprovar uma alteração de retenção.
@@ -107,4 +107,4 @@ Lembre-se das seguintes práticas ao usar o Agente de gerenciamento de dados:
 
 ## Próximas etapas {#next-steps}
 
-Para saber mais sobre as habilidades, escopo, comportamento e limitações do Agente de Gerenciamento de Dados, consulte a [visão geral do Agente de Gerenciamento de Dados](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Para obter mais informações sobre como as políticas de retenção de data lake funcionam no Adobe Experience Platform, consulte o [guia de retenção do conjunto de dados (TTL) de eventos de experiência](https://experienceleague.adobe.com/pt-br/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
+Para saber mais sobre o escopo, o comportamento e as limitações das habilidades de agente de gerenciamento de dados, consulte a [Visão geral das habilidades de agente de gerenciamento de dados](https://experienceleague.adobe.com/pt-br/docs/cx-enterprise-ai/experience-cloud-ai/agents/data-management). Para obter mais informações sobre como as políticas de retenção de data lake funcionam no Adobe Experience Platform, consulte o [guia de retenção do conjunto de dados (TTL) de eventos de experiência](https://experienceleague.adobe.com/pt-br/docs/experience-platform/catalog/datasets/experience-event-dataset-retention-ttl-guide).
